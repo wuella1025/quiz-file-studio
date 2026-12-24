@@ -1,0 +1,4652 @@
+{
+  "subjectId": "java-final",
+  "subjectName": "Java 期末考",
+  "schema_version": 1,
+  "chapter_6": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "Class 最接近什麼？",
+      "options": {
+        "A": "物件的規格／設計圖",
+        "B": "已建立好的單一實體",
+        "C": "for 迴圈",
+        "D": "Scanner"
+      },
+      "answer": "A",
+      "explanation": "Class 用來描述某一類物件的結構與功能。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "Object 最接近什麼？",
+      "options": {
+        "A": "Class 建立出的實體",
+        "B": "Java 關鍵字 class",
+        "C": "import",
+        "D": "陣列長度"
+      },
+      "answer": "A",
+      "explanation": "Object 是真正被建立並使用的個體。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "Student 是 Class，student1 通常代表？",
+      "options": {
+        "A": "一個 Student 物件",
+        "B": "一個 int",
+        "C": "一個 Exception",
+        "D": "一個 for"
+      },
+      "answer": "A",
+      "explanation": "student1 可以參考一個 Student 實體。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "OOP 會把什麼整理在一起？",
+      "options": {
+        "A": "相關資料與功能",
+        "B": "只有變數",
+        "C": "只有方法",
+        "D": "只有註解"
+      },
+      "answer": "A",
+      "explanation": "物件通常同時具有狀態與行為。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "同一個 Class 可以建立多個 Object 嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "永遠只能一個",
+        "D": "只有陣列才能"
+      },
+      "answer": "A",
+      "explanation": "例如同一個 Student 類別可以建立多位學生物件。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "Java 定義類別使用哪個關鍵字？",
+      "options": {
+        "A": "class",
+        "B": "new",
+        "C": "object",
+        "D": "field"
+      },
+      "answer": "A",
+      "explanation": "Java 使用 class 宣告類別。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "Student 中的 name、score 屬於？",
+      "options": {
+        "A": "Field",
+        "B": "catch",
+        "C": "switch",
+        "D": "import"
+      },
+      "answer": "A",
+      "explanation": "它們是類別中的欄位／屬性。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "哪個類別名稱較符合 Java 慣例？",
+      "options": {
+        "A": "BankAccount",
+        "B": "bankaccount",
+        "C": "bank_account",
+        "D": "BANKACCOUNT 一定最好"
+      },
+      "answer": "A",
+      "explanation": "類別通常使用 PascalCase。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "public class Student 通常放在哪個檔案？",
+      "options": {
+        "A": "Student.java",
+        "B": "Main.txt",
+        "C": "student.exe",
+        "D": "Object.java"
+      },
+      "answer": "A",
+      "explanation": "public class 名稱要和檔名一致。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "Field 最主要用來？",
+      "options": {
+        "A": "保存物件的資料狀態",
+        "B": "建立迴圈",
+        "C": "捕捉例外",
+        "D": "執行 javac"
+      },
+      "answer": "A",
+      "explanation": "Field 用來描述每個物件會保存的資料。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "建立物件通常使用？",
+      "options": {
+        "A": "new",
+        "B": "try",
+        "C": "return",
+        "D": "break"
+      },
+      "answer": "A",
+      "explanation": "new 用來建立新的物件。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "Student student1 = new Student(); 中 student1 是？",
+      "options": {
+        "A": "物件變數",
+        "B": "類別關鍵字",
+        "C": "Method",
+        "D": "Exception"
+      },
+      "answer": "A",
+      "explanation": "student1 用來參考建立出的 Student 物件。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "new Student() 的作用？",
+      "options": {
+        "A": "建立 Student 物件",
+        "B": "建立 int",
+        "C": "建立 for",
+        "D": "建立 import"
+      },
+      "answer": "A",
+      "explanation": "new Student() 會建立新的 Student 實體。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "只定義 Student 類別就已經有 student1 了嗎？",
+      "options": {
+        "A": "沒有",
+        "B": "有",
+        "C": "一定有 10 個",
+        "D": "只有 Scanner 時有"
+      },
+      "answer": "A",
+      "explanation": "Class 是規格，Object 還需要另外建立。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "同一個 Student 類別可以 new 多次嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只能一次",
+        "D": "只能兩次"
+      },
+      "answer": "A",
+      "explanation": "可以建立多個不同 Student 物件。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "兩個 Java 檔一起編譯可用？",
+      "options": {
+        "A": "javac Student.java Main.java",
+        "B": "java Main.java",
+        "C": "java Student Main",
+        "D": "javac Main.class"
+      },
+      "answer": "A",
+      "explanation": "javac 負責編譯原始碼。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "目前資料夾所有 .java 都一起編譯可用？",
+      "options": {
+        "A": "javac *.java",
+        "B": "java *.java",
+        "C": "javac *.class",
+        "D": "java Main.class"
+      },
+      "answer": "A",
+      "explanation": "萬用字元可匹配目前資料夾的 .java。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "編譯後執行 Main 用？",
+      "options": {
+        "A": "java Main",
+        "B": "java Main.java",
+        "C": "javac Main",
+        "D": "run Main"
+      },
+      "answer": "A",
+      "explanation": "執行已編譯 class 時不加 .java。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": ".class 是什麼？",
+      "options": {
+        "A": "編譯後的 Bytecode",
+        "B": "原始碼",
+        "C": "圖片",
+        "D": "設定檔"
+      },
+      "answer": "A",
+      "explanation": "javac 會把 .java 編成 .class。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "Main.java 找不到 Student 時先檢查？",
+      "options": {
+        "A": "Student.java 是否一起編譯",
+        "B": "螢幕亮度",
+        "C": "鍵盤語言",
+        "D": "網路速度"
+      },
+      "answer": "A",
+      "explanation": "多檔案程式要把相依類別一起編譯。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "讀取 student1 的 name，正確寫法？",
+      "options": {
+        "A": "student1.name",
+        "B": "student1->name",
+        "C": "name(student1)",
+        "D": "Student(name)"
+      },
+      "answer": "A",
+      "explanation": "Java 使用點號存取物件成員。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "student1.score = 90 表示？",
+      "options": {
+        "A": "修改 student1 的 score",
+        "B": "建立新 Class",
+        "C": "刪除 student1",
+        "D": "建立陣列"
+      },
+      "answer": "A",
+      "explanation": "這是在修改該物件的 Field。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "Field 透過什麼符號存取？",
+      "options": {
+        "A": ".",
+        "B": ":",
+        "C": "#",
+        "D": "%"
+      },
+      "answer": "A",
+      "explanation": "Java 使用 . 存取物件成員。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "student1.name 中的 name 是？",
+      "options": {
+        "A": "Student 的 Field",
+        "B": "Java 檔名",
+        "C": "catch",
+        "D": "import"
+      },
+      "answer": "A",
+      "explanation": "name 是 Student 類別中定義的屬性。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "本章為什麼暫時直接操作 Field？",
+      "options": {
+        "A": "先專注理解 Object",
+        "B": "因為 private 不存在",
+        "C": "因為 Getter 不能用",
+        "D": "因為 Java 規定 Field 都 public"
+      },
+      "answer": "A",
+      "explanation": "封裝會在下一份教材再正式學。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "Instance Method 通常如何呼叫？",
+      "options": {
+        "A": "物件.方法()",
+        "B": "import.方法()",
+        "C": "catch.方法()",
+        "D": "array.length.方法()"
+      },
+      "answer": "A",
+      "explanation": "Instance Method 屬於某個物件。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "student1.isPass() 使用誰的 score？",
+      "options": {
+        "A": "student1",
+        "B": "student2",
+        "C": "所有 Student",
+        "D": "一定是 0"
+      },
+      "answer": "A",
+      "explanation": "透過 student1 呼叫就使用 student1 的狀態。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "showInfo() 能直接使用 name 的原因？",
+      "options": {
+        "A": "name 是物件 Field",
+        "B": "name 一定是 static",
+        "C": "Scanner 自動提供",
+        "D": "Java 自動建立區域變數"
+      },
+      "answer": "A",
+      "explanation": "Instance Method 可使用同一物件的 Field。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "哪個功能適合放 Student？",
+      "options": {
+        "A": "isPass()",
+        "B": "calculateProductStock()",
+        "C": "shutdownComputer()",
+        "D": "readUnrelatedFile()"
+      },
+      "answer": "A",
+      "explanation": "方法應和類別責任有關。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "Instance Method 最接近？",
+      "options": {
+        "A": "物件的行為／功能",
+        "B": "Java 檔名",
+        "C": "陣列長度",
+        "D": "例外名稱"
+      },
+      "answer": "A",
+      "explanation": "Method 描述物件可以做什麼。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "student1 和 student2 的 Field 一定相同嗎？",
+      "options": {
+        "A": "不一定",
+        "B": "一定",
+        "C": "只有 name 相同",
+        "D": "只有 score 相同"
+      },
+      "answer": "A",
+      "explanation": "每個物件可以保存不同狀態。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "修改 student1.score，student2.score 通常？",
+      "options": {
+        "A": "不受影響",
+        "B": "一定一起變",
+        "C": "一定變 0",
+        "D": "物件會消失"
+      },
+      "answer": "A",
+      "explanation": "不同 Object 的 Field 是各自的。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "同一個 Class 的不同 Object 共同的是？",
+      "options": {
+        "A": "結構與行為規格",
+        "B": "所有實際資料",
+        "C": "記憶體位置",
+        "D": "變數名稱"
+      },
+      "answer": "A",
+      "explanation": "Class 定義共同規格。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "student2.showInfo() 顯示誰的資料？",
+      "options": {
+        "A": "student2",
+        "B": "student1",
+        "C": "所有 Student",
+        "D": "一定沒有資料"
+      },
+      "answer": "A",
+      "explanation": "透過哪個物件呼叫，就使用哪個物件的狀態。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "建立多個 Object 的價值？",
+      "options": {
+        "A": "用同一 Class 表示多個不同實體",
+        "B": "讓所有資料相同",
+        "C": "不再需要 Class",
+        "D": "不再需要 Method"
+      },
+      "answer": "A",
+      "explanation": "例如可以表示很多學生、商品、帳戶。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "Student[] students 表示？",
+      "options": {
+        "A": "可以存 Student 的陣列",
+        "B": "int 陣列",
+        "C": "String 陣列",
+        "D": "Exception"
+      },
+      "answer": "A",
+      "explanation": "Student 是陣列元素型別。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "new Student[3] 是否已建立 3 個完整 Student？",
+      "options": {
+        "A": "沒有",
+        "B": "有",
+        "C": "自動有名字",
+        "D": "自動有 100 分"
+      },
+      "answer": "A",
+      "explanation": "只是先建立 3 個參照位置。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "students[0].name 表示？",
+      "options": {
+        "A": "第 0 個 Student 的 name",
+        "B": "陣列長度",
+        "C": "第 0 個 int",
+        "D": "Class 名稱"
+      },
+      "answer": "A",
+      "explanation": "先取得第 0 個 Object 再存取 Field。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "students[i].showInfo() 表示？",
+      "options": {
+        "A": "呼叫第 i 個 Student 的方法",
+        "B": "刪除第 i 個物件",
+        "C": "建立陣列",
+        "D": "取得 length"
+      },
+      "answer": "A",
+      "explanation": "陣列元素是 Student Object。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "Object Array 適合？",
+      "options": {
+        "A": "管理多個同類型物件",
+        "B": "只管理一個 int",
+        "C": "只處理例外",
+        "D": "只印 Hello"
+      },
+      "answer": "A",
+      "explanation": "例如一班學生或一批商品。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "Product product; 後直接 product.name 可能有什麼問題？",
+      "options": {
+        "A": "還沒有建立 Product Object",
+        "B": "Product 不能有 Field",
+        "C": "String 不能用",
+        "D": "一定是 Exception"
+      },
+      "answer": "A",
+      "explanation": "應先 new Product()。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "Main 使用 Student 時多檔案應？",
+      "options": {
+        "A": "一起 javac 編譯",
+        "B": "只執行 Main.java",
+        "C": "刪除 Student.java",
+        "D": "把 Student 改 int"
+      },
+      "answer": "A",
+      "explanation": "相關類別需完成編譯。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "在 static main 呼叫 Instance Method 通常需要？",
+      "options": {
+        "A": "Object",
+        "B": "import",
+        "C": "catch",
+        "D": "throws"
+      },
+      "answer": "A",
+      "explanation": "Instance Method 應透過物件呼叫。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "new Student[3] 後可直接 students[0].name？",
+      "options": {
+        "A": "不行，先建立 students[0]",
+        "B": "一定可以",
+        "C": "只有 score 可以",
+        "D": "Java 自動 new"
+      },
+      "answer": "A",
+      "explanation": "陣列元素尚未指向 Student Object。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "OOP 初學除錯很重要的一問？",
+      "options": {
+        "A": "這個 Object 到底有沒有真的建立？",
+        "B": "鍵盤是什麼品牌？",
+        "C": "網路快不快？",
+        "D": "螢幕多大？"
+      },
+      "answer": "A",
+      "explanation": "很多初學錯誤都和物件未建立有關。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "Class 與 Object 關係？",
+      "options": {
+        "A": "Class 是規格，Object 是實體",
+        "B": "完全相同",
+        "C": "Object 是迴圈",
+        "D": "Class 只能有一個 Object"
+      },
+      "answer": "A",
+      "explanation": "這是本章最核心概念。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "建立 Object 用？",
+      "options": {
+        "A": "new",
+        "B": "catch",
+        "C": "break",
+        "D": "import"
+      },
+      "answer": "A",
+      "explanation": "new 用來建立物件。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "Instance Method 通常？",
+      "options": {
+        "A": "透過 Object 呼叫",
+        "B": "一定直接從 main",
+        "C": "只能用 static",
+        "D": "只能在陣列呼叫"
+      },
+      "answer": "A",
+      "explanation": "例如 student1.showInfo()。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "多檔案程式編譯可用？",
+      "options": {
+        "A": "javac *.java",
+        "B": "java *.java",
+        "C": "java Main.java 一定",
+        "D": "javac *.class"
+      },
+      "answer": "A",
+      "explanation": "先把相關 .java 編成 .class。",
+      "practice_group": 10,
+      "source_number": 4
+    }
+  ],
+  "chapter_7": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "封裝主要想解決什麼？",
+      "options": {
+        "A": "保護資料並控制修改方式",
+        "B": "讓所有資料都不能使用",
+        "C": "取消 Method",
+        "D": "取代 Class"
+      },
+      "answer": "A",
+      "explanation": "封裝讓物件自己管理資料與規則。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "student.score = 500 的問題？",
+      "options": {
+        "A": "型別可能正確，但資料規則不合理",
+        "B": "一定無法編譯",
+        "C": "一定是 NullPointerException",
+        "D": "一定是陣列錯誤"
+      },
+      "answer": "A",
+      "explanation": "500 是 int，但通常不是合理成績。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "哪個較符合封裝精神？",
+      "options": {
+        "A": "透過 deposit()/withdraw() 操作 balance",
+        "B": "任何地方直接改 balance",
+        "C": "所有 Field 都改 static",
+        "D": "所有邏輯放 main"
+      },
+      "answer": "A",
+      "explanation": "物件應自己維護狀態。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "封裝是否代表資料完全不能讀？",
+      "options": {
+        "A": "不是，可以提供受控制的讀取方式",
+        "B": "是，永遠不能讀",
+        "C": "只能 main 讀",
+        "D": "只能 Scanner 讀"
+      },
+      "answer": "A",
+      "explanation": "Getter 就是常見的受控制讀取入口。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "下列哪個常用來實作封裝？",
+      "options": {
+        "A": "private",
+        "B": "break",
+        "C": "continue",
+        "D": "array.length"
+      },
+      "answer": "A",
+      "explanation": "private 是 Java 常用的存取控制修飾詞。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "private Field 可以被哪裡直接存取？",
+      "options": {
+        "A": "自己的 Class 內",
+        "B": "任何地方",
+        "C": "只有 main",
+        "D": "只有陣列"
+      },
+      "answer": "A",
+      "explanation": "private 只允許自己的 Class 直接存取。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "public 成員可以先怎麼理解？",
+      "options": {
+        "A": "其他 Class 也可以存取",
+        "B": "只能自己 Class 使用",
+        "C": "一定是 static",
+        "D": "一定不能修改"
+      },
+      "answer": "A",
+      "explanation": "本課先把 public 理解成對外開放。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "score 是 private，Main 直接 student.score = 90？",
+      "options": {
+        "A": "通常編譯失敗",
+        "B": "一定成功",
+        "C": "自動變 public",
+        "D": "自動呼叫 Setter"
+      },
+      "answer": "A",
+      "explanation": "private 阻止外部直接存取。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "private 是否代表 Student 自己也不能使用 score？",
+      "options": {
+        "A": "不是",
+        "B": "是",
+        "C": "只有 Constructor 可以",
+        "D": "只有 Getter 可以"
+      },
+      "answer": "A",
+      "explanation": "類別內部仍可直接使用自己的 private Field。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "目前常見封裝搭配？",
+      "options": {
+        "A": "private Field + public Method",
+        "B": "public Field + 不要 Method",
+        "C": "全部 static",
+        "D": "全部寫 main"
+      },
+      "answer": "A",
+      "explanation": "Field 隱藏，透過公開方法操作。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "Getter 的主要用途？",
+      "options": {
+        "A": "讀取 private 資料",
+        "B": "一定修改資料",
+        "C": "建立 Object",
+        "D": "建立陣列"
+      },
+      "answer": "A",
+      "explanation": "Getter 是受控制的資料讀取入口。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "score 的 Getter 慣例名稱？",
+      "options": {
+        "A": "getScore()",
+        "B": "setScore()",
+        "C": "scoreGet()",
+        "D": "readScoreJava()"
+      },
+      "answer": "A",
+      "explanation": "一般使用 get + Field 名稱。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "Getter 通常需要？",
+      "options": {
+        "A": "return 資料",
+        "B": "一定 void",
+        "C": "一定 static",
+        "D": "一定 new"
+      },
+      "answer": "A",
+      "explanation": "Getter 常回傳對應資料。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "private Field 外部要讀取，常見方式？",
+      "options": {
+        "A": "public Getter",
+        "B": "直接 Field",
+        "C": "改成 static",
+        "D": "一定不能讀"
+      },
+      "answer": "A",
+      "explanation": "Getter 是封裝常見做法。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "每個 private Field 都一定要 Getter？",
+      "options": {
+        "A": "不一定",
+        "B": "一定",
+        "C": "只有 int 一定",
+        "D": "只有 String 一定"
+      },
+      "answer": "A",
+      "explanation": "是否開放讀取應依設計需求決定。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "Setter 主要用途？",
+      "options": {
+        "A": "修改資料並可加入驗證",
+        "B": "只讀資料",
+        "C": "建立 Class",
+        "D": "建立 import"
+      },
+      "answer": "A",
+      "explanation": "Setter 可以集中控制修改規則。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "setScore(500) 較合理的處理？",
+      "options": {
+        "A": "先驗證 0～100",
+        "B": "直接接受",
+        "C": "刪除 Object",
+        "D": "改成 String"
+      },
+      "answer": "A",
+      "explanation": "Setter 可以拒絕不合理資料。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "每個 private Field 都一定需要 Setter？",
+      "options": {
+        "A": "不一定",
+        "B": "一定",
+        "C": "只有 int 一定",
+        "D": "只有 String 一定"
+      },
+      "answer": "A",
+      "explanation": "有些資料不應允許外部任意修改。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": "Setter 常見回傳型別？",
+      "options": {
+        "A": "void",
+        "B": "一定 int",
+        "C": "一定 String",
+        "D": "一定 boolean"
+      },
+      "answer": "A",
+      "explanation": "入門 Setter 常使用 void。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "驗證規則放在相關 Class 的好處？",
+      "options": {
+        "A": "集中維護",
+        "B": "一定比較慢",
+        "C": "不能重用",
+        "D": "只能 main 使用"
+      },
+      "answer": "A",
+      "explanation": "規則集中較容易維護與保持一致。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "this 代表？",
+      "options": {
+        "A": "目前物件",
+        "B": "目前 Class 檔名",
+        "C": "Scanner",
+        "D": "陣列"
+      },
+      "answer": "A",
+      "explanation": "this 代表正在執行此 Instance Method 的 Object。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "this.name 中的 name 是？",
+      "options": {
+        "A": "目前物件的 Field",
+        "B": "一定是參數",
+        "C": "Class 名稱",
+        "D": "package"
+      },
+      "answer": "A",
+      "explanation": "this.name 明確指定物件自己的 Field。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "this.name = name 右側 name 通常是？",
+      "options": {
+        "A": "方法參數",
+        "B": "Java 檔名",
+        "C": "Exception",
+        "D": "static Class"
+      },
+      "answer": "A",
+      "explanation": "這是參數和 Field 同名的常見寫法。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "student1.setName() 執行時 this 通常代表？",
+      "options": {
+        "A": "student1",
+        "B": "student2",
+        "C": "Student.class",
+        "D": "main"
+      },
+      "answer": "A",
+      "explanation": "誰呼叫 Instance Method，this 就代表誰。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "name = name 的常見問題？",
+      "options": {
+        "A": "可能只是把參數指定給自己",
+        "B": "一定修改 Field",
+        "C": "一定編譯錯誤",
+        "D": "會建立 Object"
+      },
+      "answer": "A",
+      "explanation": "沒有 this 時，兩邊可能都是參數。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "Constructor 名稱和什麼相同？",
+      "options": {
+        "A": "Class 名稱",
+        "B": "Field 名稱",
+        "C": "main",
+        "D": "檔案副檔名"
+      },
+      "answer": "A",
+      "explanation": "Constructor 名稱必須和 Class 相同。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "Constructor 有回傳型別嗎？",
+      "options": {
+        "A": "沒有",
+        "B": "一定 void",
+        "C": "一定 int",
+        "D": "一定 Object"
+      },
+      "answer": "A",
+      "explanation": "Constructor 連 void 都不寫。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "Constructor 何時執行？",
+      "options": {
+        "A": "new Object 時",
+        "B": "for 每次迴圈",
+        "C": "catch 時",
+        "D": "import 時"
+      },
+      "answer": "A",
+      "explanation": "建立物件時會呼叫對應 Constructor。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "public void Student(...) 是？",
+      "options": {
+        "A": "普通 Method",
+        "B": "Constructor",
+        "C": "Field",
+        "D": "Object"
+      },
+      "answer": "A",
+      "explanation": "有 void 就不是 Constructor。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "自己寫了 Student(String name) 後，new Student()？",
+      "options": {
+        "A": "若沒有無參數版本通常編譯失敗",
+        "B": "一定成功",
+        "C": "自動補 0",
+        "D": "自動呼叫 Getter"
+      },
+      "answer": "A",
+      "explanation": "自己宣告 Constructor 後，不再自動提供原本的預設無參數版本。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "Constructor 可以驗證參數嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只有 Getter 可以",
+        "D": "只有 main 可以"
+      },
+      "answer": "A",
+      "explanation": "Constructor 可確保物件建立時的資料合理。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "new Student(\"Amy\", 500) 若不合理，適合？",
+      "options": {
+        "A": "拒絕並拋出 IllegalArgumentException",
+        "B": "一定接受",
+        "C": "改成 String",
+        "D": "刪除 Class"
+      },
+      "answer": "A",
+      "explanation": "不合法參數可用 IllegalArgumentException 表示。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "Constructor 呼叫 setScore(score) 的可能好處？",
+      "options": {
+        "A": "重用驗證規則",
+        "B": "把 score 變 static",
+        "C": "刪除 Object",
+        "D": "一定比較慢"
+      },
+      "answer": "A",
+      "explanation": "可以避免同一條驗證規則重複。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "驗證規則散落在 main、Setter、Constructor 的缺點？",
+      "options": {
+        "A": "容易不一致",
+        "B": "一定更安全",
+        "C": "一定更快",
+        "D": "完全沒差"
+      },
+      "answer": "A",
+      "explanation": "規則變更時容易漏改。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "合理的封裝目標？",
+      "options": {
+        "A": "Object 自己維護有效狀態",
+        "B": "所有資料都 public",
+        "C": "所有規則都 main",
+        "D": "不要 Method"
+      },
+      "answer": "A",
+      "explanation": "封裝讓物件自己保護狀態。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "Constructor Overloading 是？",
+      "options": {
+        "A": "同一 Class 有多個不同參數列表的 Constructor",
+        "B": "繼承",
+        "C": "多型",
+        "D": "Interface"
+      },
+      "answer": "A",
+      "explanation": "多載讓物件有不同初始化方式。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "Java 用什麼分辨 Constructor 多載？",
+      "options": {
+        "A": "參數列表",
+        "B": "只有回傳型別",
+        "C": "只有內容",
+        "D": "只有變數名稱"
+      },
+      "answer": "A",
+      "explanation": "多載依參數數量、型別、順序判斷。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "this(...) 的用途？",
+      "options": {
+        "A": "呼叫同一 Class 的另一個 Constructor",
+        "B": "存取 Field",
+        "C": "呼叫父類別",
+        "D": "建立陣列"
+      },
+      "answer": "A",
+      "explanation": "this(...) 是 Constructor chaining。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "this(...) 應放哪裡？",
+      "options": {
+        "A": "Constructor 第一行",
+        "B": "任意位置",
+        "C": "main 最後",
+        "D": "catch 中"
+      },
+      "answer": "A",
+      "explanation": "Java 要求 this(...) 是 Constructor 第一個敘述。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "this.name 和 this(...) 是否相同？",
+      "options": {
+        "A": "不同",
+        "B": "完全相同",
+        "C": "都只能在 main",
+        "D": "都代表 static"
+      },
+      "answer": "A",
+      "explanation": "this.name 存取 Field；this(...) 呼叫另一個 Constructor。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "private Field 後外部直接存取？",
+      "options": {
+        "A": "通常不允許",
+        "B": "一定允許",
+        "C": "自動變 public",
+        "D": "只有 int 可以"
+      },
+      "answer": "A",
+      "explanation": "應透過 Class 提供的 public 方法操作。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "Getter 回傳 int 卻沒有 return？",
+      "options": {
+        "A": "編譯失敗",
+        "B": "一定成功",
+        "C": "自動回 0",
+        "D": "會變 Setter"
+      },
+      "answer": "A",
+      "explanation": "非 void Method 必須回傳相符資料。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "public void Product(...) 是？",
+      "options": {
+        "A": "一般 Method",
+        "B": "Constructor",
+        "C": "Getter",
+        "D": "Field"
+      },
+      "answer": "A",
+      "explanation": "Constructor 沒有任何回傳型別。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "new 的參數不符合任何 Constructor？",
+      "options": {
+        "A": "通常編譯失敗",
+        "B": "Java 自動猜",
+        "C": "自動補 null",
+        "D": "自動新增 Constructor"
+      },
+      "answer": "A",
+      "explanation": "必須找到參數列表相符的 Constructor。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "自己寫了有參數 Constructor 後，無參數 new？",
+      "options": {
+        "A": "除非自己另外定義，否則通常不能用",
+        "B": "一定還能用",
+        "C": "自動呼叫 Setter",
+        "D": "自動建立 Getter"
+      },
+      "answer": "A",
+      "explanation": "Java 不再自動提供原本的預設無參數 Constructor。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "封裝最核心的目的？",
+      "options": {
+        "A": "讓 Object 自己管理資料與規則",
+        "B": "讓所有 Field 變 static",
+        "C": "取消 Method",
+        "D": "只為了縮短程式"
+      },
+      "answer": "A",
+      "explanation": "封裝保護狀態並提供合理操作入口。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "private Field 外部常透過什麼操作？",
+      "options": {
+        "A": "public Method",
+        "B": "直接 Field",
+        "C": "一定 static",
+        "D": "package 名稱"
+      },
+      "answer": "A",
+      "explanation": "Getter、Setter 或行為 Method 都是常見入口。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "Constructor 主要用途？",
+      "options": {
+        "A": "建立 Object 時初始化必要資料",
+        "B": "取代 Class",
+        "C": "建立陣列",
+        "D": "捕捉所有 Exception"
+      },
+      "answer": "A",
+      "explanation": "Constructor 在 new 時初始化物件。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "this(...) 主要用途？",
+      "options": {
+        "A": "重用同 Class 另一個 Constructor",
+        "B": "讀取 private Field",
+        "C": "呼叫 Getter",
+        "D": "建立父類別"
+      },
+      "answer": "A",
+      "explanation": "this(...) 可減少 Constructor 重複。",
+      "practice_group": 10,
+      "source_number": 4
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "question": "下一份教材適合接什麼？",
+      "options": {
+        "A": "繼承與多型",
+        "B": "重新學變數",
+        "C": "只學 Scanner",
+        "D": "只學陣列"
+      },
+      "answer": "A",
+      "explanation": "封裝與 Constructor 是進入繼承、多型的重要基礎。",
+      "practice_group": 10,
+      "source_number": 5
+    }
+  ],
+  "chapter_8": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "繼承最適合表達哪種關係？",
+      "options": {
+        "A": "is-a",
+        "B": "has-a",
+        "C": "part-of 一定",
+        "D": "完全無關"
+      },
+      "answer": "A",
+      "explanation": "例如 Dog is an Animal。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "Dog 與 Animal 的合理說法？",
+      "options": {
+        "A": "Dog is an Animal",
+        "B": "Dog has an Animal only",
+        "C": "Animal is an int",
+        "D": "完全無關"
+      },
+      "answer": "A",
+      "explanation": "Dog 可以視為 Animal 的一種。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "Car 與 Engine 比較接近？",
+      "options": {
+        "A": "has-a",
+        "B": "is-a",
+        "C": "extends 一定",
+        "D": "多型一定"
+      },
+      "answer": "A",
+      "explanation": "Car 擁有 Engine，不代表 Car 是 Engine。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "繼承的用途之一？",
+      "options": {
+        "A": "共用合理的共同資料與行為",
+        "B": "讓所有 Field 變 public",
+        "C": "取消 Constructor",
+        "D": "取代所有 Class"
+      },
+      "answer": "A",
+      "explanation": "共同部分可以放在父類別。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "使用繼承前最先應該確認？",
+      "options": {
+        "A": "是否存在合理 is-a 關係",
+        "B": "能不能少寫一行",
+        "C": "有沒有 Scanner",
+        "D": "有沒有陣列"
+      },
+      "answer": "A",
+      "explanation": "語意合理比單純重用更重要。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "Java 類別繼承使用哪個關鍵字？",
+      "options": {
+        "A": "extends",
+        "B": "implements",
+        "C": "new",
+        "D": "this"
+      },
+      "answer": "A",
+      "explanation": "一般 Class 繼承 Class 使用 extends。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "Dog extends Animal 中 Animal 是？",
+      "options": {
+        "A": "父類別",
+        "B": "子類別",
+        "C": "Object 變數",
+        "D": "Interface"
+      },
+      "answer": "A",
+      "explanation": "Animal 是 Superclass。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "Dog extends Animal 中 Dog 是？",
+      "options": {
+        "A": "子類別",
+        "B": "父類別",
+        "C": "Field",
+        "D": "Constructor"
+      },
+      "answer": "A",
+      "explanation": "Dog 是 Subclass。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "子類別可以增加自己的 Method 嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只能 Getter",
+        "D": "只能 static"
+      },
+      "answer": "A",
+      "explanation": "例如 Dog 可以新增 bark()。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "Dog 沒有自己寫 eat() 卻能使用的原因？",
+      "options": {
+        "A": "從 Animal 繼承可存取的行為",
+        "B": "Java 自動產生任何 Method",
+        "C": "因為 eat 是變數",
+        "D": "因為 Scanner"
+      },
+      "answer": "A",
+      "explanation": "子類別可使用父類別提供的可存取成員。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "父類別 private Field，子類別可以直接存取嗎？",
+      "options": {
+        "A": "通常不可以",
+        "B": "一定可以",
+        "C": "只有 int 可以",
+        "D": "只有 Constructor 可以"
+      },
+      "answer": "A",
+      "explanation": "private 只允許自己的 Class 直接存取。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "Dog 要使用 Animal 的 private name，可透過？",
+      "options": {
+        "A": "public Getter",
+        "B": "直接 name",
+        "C": "import",
+        "D": "array.length"
+      },
+      "answer": "A",
+      "explanation": "父類別可提供公開方法。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "繼承後 private 是否失效？",
+      "options": {
+        "A": "不會",
+        "B": "會",
+        "C": "只有 String 失效",
+        "D": "只有 int 失效"
+      },
+      "answer": "A",
+      "explanation": "封裝規則仍然存在。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "本課對 Field 的主要建議？",
+      "options": {
+        "A": "private + public Method",
+        "B": "全部 public",
+        "C": "全部 static",
+        "D": "全部放 Main"
+      },
+      "answer": "A",
+      "explanation": "延續前一份封裝教材。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "protected 本章怎麼處理？",
+      "options": {
+        "A": "先知道即可，不深入",
+        "B": "完全取代 private",
+        "C": "一定全部使用",
+        "D": "只有 Main 可用"
+      },
+      "answer": "A",
+      "explanation": "本章先維持 private + public Method 的清楚邊界。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "Method Overriding 是？",
+      "options": {
+        "A": "子類別重寫父類別既有 Method",
+        "B": "同名不同參數",
+        "C": "建立 Constructor",
+        "D": "建立 Field"
+      },
+      "answer": "A",
+      "explanation": "覆寫發生在父子類別關係中。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "@Override 的用途？",
+      "options": {
+        "A": "協助確認覆寫並提升可讀性",
+        "B": "建立 Object",
+        "C": "宣告陣列",
+        "D": "處理 Exception"
+      },
+      "answer": "A",
+      "explanation": "編譯器可協助檢查是否真的覆寫。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "Dog 改寫 Animal.makeSound() 屬於？",
+      "options": {
+        "A": "Overriding",
+        "B": "Overloading",
+        "C": "Encapsulation",
+        "D": "Constructor"
+      },
+      "answer": "A",
+      "explanation": "同一 Method 在子類別提供不同實作。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": "work() 與 work(int hours) 通常屬於？",
+      "options": {
+        "A": "Overloading",
+        "B": "Overriding",
+        "C": "Inheritance only",
+        "D": "Getter"
+      },
+      "answer": "A",
+      "explanation": "參數列表不同。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "覆寫的目的之一？",
+      "options": {
+        "A": "讓子類別提供自己的行為版本",
+        "B": "讓 Field 變 public",
+        "C": "刪除父類別",
+        "D": "避免建立 Object"
+      },
+      "answer": "A",
+      "explanation": "共同規格可以由不同子類別產生不同實作。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "super(...) 主要用來？",
+      "options": {
+        "A": "呼叫父類別 Constructor",
+        "B": "呼叫同 Class Constructor",
+        "C": "建立陣列",
+        "D": "建立 Interface"
+      },
+      "answer": "A",
+      "explanation": "父類別部分通常由 super(...) 初始化。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "super(...) 在 Constructor 中必須放？",
+      "options": {
+        "A": "第一行",
+        "B": "最後一行",
+        "C": "任意位置",
+        "D": "catch 中"
+      },
+      "answer": "A",
+      "explanation": "Java 要求父類別建構先發生。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "super.showInfo() 表示？",
+      "options": {
+        "A": "呼叫父類別版本",
+        "B": "呼叫子類別版本",
+        "C": "建立 Object",
+        "D": "呼叫 main"
+      },
+      "answer": "A",
+      "explanation": "super.method() 可使用父類別實作。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "this(...) 與 super(...) 的差別？",
+      "options": {
+        "A": "前者同 Class Constructor，後者父 Class Constructor",
+        "B": "完全一樣",
+        "C": "都只能呼叫 Method",
+        "D": "都建立陣列"
+      },
+      "answer": "A",
+      "explanation": "呼叫目標不同。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "父類別只有 Animal(String name)，Dog Constructor 通常要？",
+      "options": {
+        "A": "適當呼叫 super(name)",
+        "B": "直接忽略父類別",
+        "C": "一定改 static",
+        "D": "刪除 Constructor"
+      },
+      "answer": "A",
+      "explanation": "父類別需要先完成初始化。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "多型常見基本寫法？",
+      "options": {
+        "A": "父類別變數參考子類別 Object",
+        "B": "子類別不能給父類別",
+        "C": "所有 Method static",
+        "D": "所有 Field public"
+      },
+      "answer": "A",
+      "explanation": "例如 Animal a = new Dog(...)。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "Animal a = new Dog(\"Lucky\") 的實際 Object 型別？",
+      "options": {
+        "A": "Dog",
+        "B": "Animal 一定",
+        "C": "String",
+        "D": "Scanner"
+      },
+      "answer": "A",
+      "explanation": "右側 new Dog 決定真正建立的 Object。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "多型的價值之一？",
+      "options": {
+        "A": "用共同父類別處理不同子類別",
+        "B": "讓所有 Class 完全相同",
+        "C": "取消 Override",
+        "D": "不用 Object"
+      },
+      "answer": "A",
+      "explanation": "呼叫端可面向共同型別。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "Employee e = new Manager(...) 是否合理？",
+      "options": {
+        "A": "若 Manager extends Employee，合理",
+        "B": "永遠不合理",
+        "C": "只有陣列才能",
+        "D": "只有 static 才能"
+      },
+      "answer": "A",
+      "explanation": "Manager 是 Employee 的一種。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "多型最適合搭配什麼？",
+      "options": {
+        "A": "共同父類別 Method + 子類別 Override",
+        "B": "所有 Field public",
+        "C": "大量複製程式",
+        "D": "取消繼承"
+      },
+      "answer": "A",
+      "explanation": "共同規格與不同實作是核心。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "Override Method 的執行版本主要看？",
+      "options": {
+        "A": "實際 Object 型別",
+        "B": "變數名稱",
+        "C": "檔名",
+        "D": "陣列 index"
+      },
+      "answer": "A",
+      "explanation": "執行時會依實際 Object 動態派發。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "Animal a = new Dog(...) 中 a 的宣告型別？",
+      "options": {
+        "A": "Animal",
+        "B": "Dog",
+        "C": "String",
+        "D": "Object[]"
+      },
+      "answer": "A",
+      "explanation": "左側決定參照變數型別。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "Animal a = new Dog(...) 中實際型別？",
+      "options": {
+        "A": "Dog",
+        "B": "Animal",
+        "C": "Scanner",
+        "D": "int"
+      },
+      "answer": "A",
+      "explanation": "右側 new Dog 建立 Dog Object。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "Dog 有 bark()，但 Animal 沒有，a.bark()？",
+      "options": {
+        "A": "通常不能直接呼叫",
+        "B": "一定可以",
+        "C": "Java 自動轉型",
+        "D": "一定呼叫 Animal"
+      },
+      "answer": "A",
+      "explanation": "可直接看到的 Method 受宣告型別限制。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "Dynamic Dispatch 最接近？",
+      "options": {
+        "A": "執行時決定 Override Method 的版本",
+        "B": "編譯時刪除 Method",
+        "C": "Constructor Overloading",
+        "D": "Getter"
+      },
+      "answer": "A",
+      "explanation": "覆寫版本會依實際 Object 決定。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "父類別陣列可以放子類別 Object 嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只能一個",
+        "D": "只能 null"
+      },
+      "answer": "A",
+      "explanation": "子類別 Object 可被父類別型別參考。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "animals[i].makeSound() 會執行哪一版？",
+      "options": {
+        "A": "依該格實際 Object 決定",
+        "B": "永遠父類別",
+        "C": "一定錯誤",
+        "D": "永遠第一格"
+      },
+      "answer": "A",
+      "explanation": "Override Method 會動態派發。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "多型陣列主要優點？",
+      "options": {
+        "A": "統一處理不同子類別",
+        "B": "強迫輸出相同",
+        "C": "不需要 Class",
+        "D": "不能 Override"
+      },
+      "answer": "A",
+      "explanation": "呼叫端可使用共同父類別 Method。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "新增 Designer extends Employee 且 Override work()，原本迴圈通常？",
+      "options": {
+        "A": "可繼續使用共同 work()",
+        "B": "一定全部重寫",
+        "C": "不能加入陣列",
+        "D": "必須刪除 Employee"
+      },
+      "answer": "A",
+      "explanation": "這是多型可擴充性的價值。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "哪個最符合多型使用？",
+      "options": {
+        "A": "Employee[] 放 Manager、Developer",
+        "B": "每種 Class 都完全分開處理",
+        "C": "所有 Method static",
+        "D": "大量 if 判斷名稱"
+      },
+      "answer": "A",
+      "explanation": "父類別型別可以統一管理子類別。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "設計繼承首先檢查？",
+      "options": {
+        "A": "is-a 關係",
+        "B": "能不能少一行",
+        "C": "有沒有 Scanner",
+        "D": "Class 名稱長度"
+      },
+      "answer": "A",
+      "explanation": "繼承首先是合理的類型關係。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "父類別 private Field，子類別？",
+      "options": {
+        "A": "不能直接存取",
+        "B": "一定可以",
+        "C": "只有 int 可以",
+        "D": "自動變 protected"
+      },
+      "answer": "A",
+      "explanation": "繼承不會破壞 private。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "work(int hours) 是否 Override work()？",
+      "options": {
+        "A": "不是",
+        "B": "是",
+        "C": "一定是多型",
+        "D": "一定 abstract"
+      },
+      "answer": "A",
+      "explanation": "參數列表不同，不是同一 Method 簽章。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "父類別只有有參數 Constructor，子類別通常要？",
+      "options": {
+        "A": "適當呼叫 super(...)",
+        "B": "完全忽略",
+        "C": "刪除 Constructor",
+        "D": "全部改 static"
+      },
+      "answer": "A",
+      "explanation": "父類別部分必須先初始化。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "下一份 abstract class 可處理什麼？",
+      "options": {
+        "A": "共同概念不希望直接實例化",
+        "B": "讓 int 變 String",
+        "C": "取代 private",
+        "D": "取代 new"
+      },
+      "answer": "A",
+      "explanation": "抽象類別可描述不直接建立的共同基礎。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "extends 表示？",
+      "options": {
+        "A": "繼承",
+        "B": "封裝",
+        "C": "例外",
+        "D": "陣列"
+      },
+      "answer": "A",
+      "explanation": "Java Class 繼承使用 extends。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "Override 表示？",
+      "options": {
+        "A": "子類別改寫父類別 Method",
+        "B": "同名不同參數一定",
+        "C": "建立 Constructor",
+        "D": "建立 Field"
+      },
+      "answer": "A",
+      "explanation": "子類別可提供不同的共同 Method 實作。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "super(name) 表示？",
+      "options": {
+        "A": "呼叫父類別 Constructor",
+        "B": "呼叫同 Class Constructor",
+        "C": "建立 Object Array",
+        "D": "呼叫 main"
+      },
+      "answer": "A",
+      "explanation": "super(...) 用來初始化父類別部分。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "Employee e = new Manager(\"Amy\") 展現？",
+      "options": {
+        "A": "多型",
+        "B": "只有封裝",
+        "C": "例外處理",
+        "D": "陣列越界"
+      },
+      "answer": "A",
+      "explanation": "父類別參照子類別 Object。",
+      "practice_group": 10,
+      "source_number": 4
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "question": "下一份主題？",
+      "options": {
+        "A": "抽象類別與介面",
+        "B": "再學封裝",
+        "C": "Scanner",
+        "D": "迴圈"
+      },
+      "answer": "A",
+      "explanation": "這是 OOP 四份教材的下一階段。",
+      "practice_group": 10,
+      "source_number": 5
+    }
+  ],
+  "chapter_9": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "抽象設計的主要目的？",
+      "options": {
+        "A": "保留共同規格，讓具體類別實作細節",
+        "B": "讓所有付款流程完全相同",
+        "C": "取消所有方法",
+        "D": "將所有資料設為 public"
+      },
+      "answer": "A",
+      "explanation": "抽象讓共同規格與具體實作分離。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "為什麼本模型不希望 Payment 的通用 pay() 被當成付款完成？",
+      "options": {
+        "A": "一般類別不能有方法",
+        "B": "pay() 只能在 main 中",
+        "C": "父類別只能使用 private 方法",
+        "D": "每種支付方式應明確提供自己的付款流程"
+      },
+      "answer": "D",
+      "explanation": "這是模型的設計需求，不是一般類別的語法限制。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "抽象與封裝的差別？",
+      "options": {
+        "A": "兩者完全相同",
+        "B": "抽象著重規格，封裝著重保護內部狀態",
+        "C": "封裝只能用於 int",
+        "D": "抽象不能搭配封裝"
+      },
+      "answer": "B",
+      "explanation": "兩者可配合使用。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "哪個適合成為共同支付規格？",
+      "options": {
+        "A": "信用卡的固定輸出訊息",
+        "B": "現金找零的特定細節",
+        "C": "pay()",
+        "D": "Main.java 檔名"
+      },
+      "answer": "C",
+      "explanation": "不同支付方式可遵守共同 pay() 規格。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "依賴共同付款規格的好處？",
+      "options": {
+        "A": "永遠不用建立物件",
+        "B": "所有輸出必須相同",
+        "C": "一定不需要繼承",
+        "D": "呼叫端不必知道每種支付的內部實作"
+      },
+      "answer": "D",
+      "explanation": "呼叫端可透過共同方法操作不同物件。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "抽象類別的正確宣告？",
+      "options": {
+        "A": "public class abstract Payment()",
+        "B": "public abstract class Payment",
+        "C": "public interface class Payment",
+        "D": "abstract new Payment"
+      },
+      "answer": "B",
+      "explanation": "abstract 是類別修飾詞。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "抽象類別可以直接 new 嗎？",
+      "options": {
+        "A": "可以，只要 Constructor 是 public",
+        "B": "可以，但只能建立一次",
+        "C": "不可以",
+        "D": "只要有 Getter 就可以"
+      },
+      "answer": "C",
+      "explanation": "public Constructor 不會解除抽象類別的實例化限制。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "抽象類別可有 Constructor 嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只能有 static Constructor",
+        "D": "只能有 private Constructor"
+      },
+      "answer": "A",
+      "explanation": "子類別可呼叫父類別 Constructor。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "Payment p = new CashPayment(300) 是否可行？",
+      "options": {
+        "A": "不行，左側不能是 abstract class",
+        "B": "一定要 new Payment",
+        "C": "只能宣告成 int",
+        "D": "可以，前提是 CashPayment 為可實例化的子類別"
+      },
+      "answer": "D",
+      "explanation": "抽象類別可作為參照型別。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "抽象類別一定要有抽象方法嗎？",
+      "options": {
+        "A": "不一定",
+        "B": "一定",
+        "C": "一定剛好一個",
+        "D": "一定至少兩個"
+      },
+      "answer": "A",
+      "explanation": "abstract class 可以只包含一般方法。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "合法的抽象方法宣告？",
+      "options": {
+        "A": "public abstract void pay() {}",
+        "B": "public abstract pay();",
+        "C": "public abstract void pay();",
+        "D": "public void pay();（一般類別中）"
+      },
+      "answer": "C",
+      "explanation": "抽象方法沒有本體並以分號結尾。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "具體 CashPayment 漏掉尚未實作的 pay()？",
+      "options": {
+        "A": "編譯失敗",
+        "B": "自動建立空方法",
+        "C": "自動忽略方法",
+        "D": "自動成為抽象類別"
+      },
+      "answer": "A",
+      "explanation": "具體類別必須完成尚未實作的抽象方法。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "@Override 的作用？",
+      "options": {
+        "A": "代替方法內容",
+        "B": "自動建立 Constructor",
+        "C": "讓 private Field 變 public",
+        "D": "協助檢查是否正確覆寫"
+      },
+      "answer": "D",
+      "explanation": "編譯器可檢查是否正確覆寫。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "抽象方法可以有大括號與方法本體嗎？",
+      "options": {
+        "A": "可以，只要大括號內是空的",
+        "B": "不可以",
+        "C": "一定要有 println",
+        "D": "一定要有 return 0"
+      },
+      "answer": "B",
+      "explanation": "抽象方法只定義規格。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "Payment p = new CreditCardPayment(500); 呼叫 p.pay()？",
+      "options": {
+        "A": "執行 Payment 的抽象宣告",
+        "B": "一定編譯失敗",
+        "C": "執行 CreditCardPayment 的 pay()",
+        "D": "執行 CashPayment 的 pay()"
+      },
+      "answer": "C",
+      "explanation": "Dynamic Dispatch 依實際物件選擇版本。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "哪個適合放在 Payment 提供共通實作？",
+      "options": {
+        "A": "所有付款都固定使用信用卡",
+        "B": "行動支付專屬操作",
+        "C": "讓每種方式複製整個流程",
+        "D": "顯示金額與結帳結束的共同流程"
+      },
+      "answer": "D",
+      "explanation": "共同流程只需維護一處。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "父類別一般方法能呼叫自己的 abstract method 嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "可以，執行時依具體物件派發",
+        "C": "只能呼叫 static 方法",
+        "D": "只能在 Main 呼叫"
+      },
+      "answer": "B",
+      "explanation": "具體物件會有對應實作。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "CreditCardPayment 物件執行 checkout() 中的 this.pay()？",
+      "options": {
+        "A": "執行信用卡支付版本",
+        "B": "一定執行 Payment 的抽象宣告",
+        "C": "執行 CashPayment 版本",
+        "D": "不執行任何方法"
+      },
+      "answer": "A",
+      "explanation": "this 代表當前實際物件。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": "抽象類別能同時包含普通方法與抽象方法嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "只能二選一",
+        "C": "可以",
+        "D": "只能有 Constructor"
+      },
+      "answer": "C",
+      "explanation": "兩類方法可共存。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "子類別一定要重寫所有普通方法嗎？",
+      "options": {
+        "A": "一定要全部重寫",
+        "B": "不必，可以沿用父類別實作",
+        "C": "只能重寫 Getter",
+        "D": "不能沿用任何方法"
+      },
+      "answer": "B",
+      "explanation": "具體類別只須完成尚未實作的抽象方法。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "類別實作介面的關鍵字？",
+      "options": {
+        "A": "implements",
+        "B": "extends（類別實作介面時）",
+        "C": "super",
+        "D": "new"
+      },
+      "answer": "A",
+      "explanation": "類別用 implements 宣告實作介面。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "Refundable 最適合描述什麼？",
+      "options": {
+        "A": "每筆交易的金額 Field",
+        "B": "一個具體現金物件",
+        "C": "可進行指定退款操作的共同契約",
+        "D": "所有 Payment 的 Constructor"
+      },
+      "answer": "C",
+      "explanation": "介面描述共同能力。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "介面中的 void refund(); 在本章情境預設是？",
+      "options": {
+        "A": "private static",
+        "B": "protected final",
+        "C": "public final",
+        "D": "public abstract"
+      },
+      "answer": "D",
+      "explanation": "普通無本體介面方法預設是 public abstract。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "實作 Refundable.refund() 要使用哪種存取修飾詞？",
+      "options": {
+        "A": "private",
+        "B": "public",
+        "C": "protected",
+        "D": "省略即可"
+      },
+      "answer": "B",
+      "explanation": "不能縮小介面 public 方法的存取範圍。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "可否直接 new Refundable() 建立介面物件？",
+      "options": {
+        "A": "不可以",
+        "B": "可以",
+        "C": "只要有 refund() 就可以",
+        "D": "只能在 main 中"
+      },
+      "answer": "A",
+      "explanation": "應建立實作介面的具體類別。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "Java 一個 class 可以直接 extends 幾個 class？",
+      "options": {
+        "A": "兩個",
+        "B": "任意多個",
+        "C": "一個",
+        "D": "至少三個"
+      },
+      "answer": "C",
+      "explanation": "Java 類別為單一直接繼承。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "一個類別可 implements 多個介面嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "最多一個",
+        "C": "只有 abstract class 可以",
+        "D": "可以"
+      },
+      "answer": "D",
+      "explanation": "多介面可組合不同能力。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "extends 與 implements 同時出現的順序？",
+      "options": {
+        "A": "implements 在前",
+        "B": "extends 在前，implements 在後",
+        "C": "順序任意",
+        "D": "不能一起使用"
+      },
+      "answer": "B",
+      "explanation": "這是類別宣告語法。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "多個介面名稱以什麼分隔？",
+      "options": {
+        "A": "逗號",
+        "B": "分號",
+        "C": "冒號",
+        "D": "加號"
+      },
+      "answer": "A",
+      "explanation": "例如 implements A, B。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "將 Refundable 與 ReceiptPrintable 拆開的好處？",
+      "options": {
+        "A": "所有類別都必須退款",
+        "B": "不能繼承 Payment",
+        "C": "一定不需要方法",
+        "D": "類別只需實作自己所需的能力"
+      },
+      "answer": "D",
+      "explanation": "介面責任更清楚。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "ReceiptPrintable[] 可以放入什麼物件？",
+      "options": {
+        "A": "只有 Payment 本身",
+        "B": "實作 ReceiptPrintable 且可實例化的類別物件",
+        "C": "任何 int",
+        "D": "只有 ReceiptPrinter"
+      },
+      "answer": "B",
+      "explanation": "元素必須能指定給介面型別。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "ReceiptPrintable r = new CreditCardPayment(500) 的宣告型別？",
+      "options": {
+        "A": "ReceiptPrintable",
+        "B": "CreditCardPayment",
+        "C": "Payment 一定",
+        "D": "CashPayment"
+      },
+      "answer": "A",
+      "explanation": "左側是宣告型別。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "r.printReceipt() 會執行哪一版？",
+      "options": {
+        "A": "介面的空內容",
+        "B": "CashPayment 的版本",
+        "C": "實際 CreditCardPayment 的 printReceipt()",
+        "D": "Main 的版本"
+      },
+      "answer": "C",
+      "explanation": "介面方法同樣支援動態派發。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "ReceiptPrintable 沒有宣告 pay()，r.pay()？",
+      "options": {
+        "A": "一定可以",
+        "B": "自動切換宣告型別",
+        "C": "會執行 printReceipt()",
+        "D": "無法直接編譯"
+      },
+      "answer": "D",
+      "explanation": "可直接呼叫的方法受宣告型別限制。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "print(ReceiptPrintable printer) 的設計優點？",
+      "options": {
+        "A": "只能接受信用卡支付",
+        "B": "必須判斷每個類別名稱",
+        "C": "可接受不同實作類別的物件",
+        "D": "不能接受 ReceiptPrinter"
+      },
+      "answer": "C",
+      "explanation": "參數依賴共同契約。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "共同付款金額、初始化與結帳流程較適合放在哪裡？",
+      "options": {
+        "A": "ReceiptPrintable 的 Instance Field",
+        "B": "Main 的區域變數",
+        "C": "每個子類別全部複製",
+        "D": "Payment 抽象類別"
+      },
+      "answer": "D",
+      "explanation": "抽象類別可保有共同狀態與流程。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "信用卡支付與獨立收據印表機的共同列印能力較適合？",
+      "options": {
+        "A": "讓 ReceiptPrinter extends Payment",
+        "B": "讓 Payment extends ReceiptPrinter",
+        "C": "ReceiptPrintable 介面",
+        "D": "將金額全部設為 public"
+      },
+      "answer": "C",
+      "explanation": "不同繼承體系也能共用能力契約。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "抽象類別與介面可同時使用嗎？",
+      "options": {
+        "A": "可以",
+        "B": "不可以",
+        "C": "只能用 interface",
+        "D": "只能用 abstract class"
+      },
+      "answer": "A",
+      "explanation": "例如 extends Payment implements Refundable。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "哪個可以有 Constructor？",
+      "options": {
+        "A": "介面",
+        "B": "抽象類別",
+        "C": "兩者都不能",
+        "D": "兩者都可以"
+      },
+      "answer": "B",
+      "explanation": "抽象類別建構子初始化父類別部分。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "介面是否永遠只能有抽象方法？",
+      "options": {
+        "A": "不是，現代 Java 支援 default 等方法",
+        "B": "是，所有版本都只能抽象方法",
+        "C": "介面不能有任何方法",
+        "D": "介面只能有 Constructor"
+      },
+      "answer": "A",
+      "explanation": "本課聚焦基本抽象契約，不否定其他語法。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "abstract void pay() {} 有什麼問題？",
+      "options": {
+        "A": "一定要改成 static",
+        "B": "抽象方法不能有方法本體",
+        "C": "必須回傳 String",
+        "D": "沒有問題"
+      },
+      "answer": "B",
+      "explanation": "抽象方法應以分號結束。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "實作 public 介面方法時省略 public？",
+      "options": {
+        "A": "自動變 public",
+        "B": "自動變 private 但合法",
+        "C": "只影響輸出格式",
+        "D": "縮小存取範圍，編譯失敗"
+      },
+      "answer": "D",
+      "explanation": "介面公開契約不能縮小存取範圍。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "CreditCardPayment 使用哪個關鍵字實作 Refundable？",
+      "options": {
+        "A": "extends",
+        "B": "new",
+        "C": "implements",
+        "D": "this"
+      },
+      "answer": "C",
+      "explanation": "類別實作介面使用 implements。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "巨大介面的主要風險？",
+      "options": {
+        "A": "可能迫使類別實作不需要的方法",
+        "B": "一定提高效能",
+        "C": "自動產生退款功能",
+        "D": "不影響任何實作者"
+      },
+      "answer": "A",
+      "explanation": "介面應維持合理且清楚的責任。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "具體子類別如何處理尚未實作的 abstract method？",
+      "options": {
+        "A": "刪除父類別",
+        "B": "提供相符的實作",
+        "C": "在 Main 寫同名方法即可",
+        "D": "把 Field 改 public"
+      },
+      "answer": "B",
+      "explanation": "具體類別需要履行抽象契約。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "抽象類別的特色？",
+      "options": {
+        "A": "一定不能有 Field",
+        "B": "一定不能有 Constructor",
+        "C": "不能直接實例化，但可提供共同實作",
+        "D": "只能有 static 方法"
+      },
+      "answer": "C",
+      "explanation": "抽象類別可提供共同基礎。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "介面型別能用於多型嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "可以",
+        "C": "只能宣告常數",
+        "D": "只能用於 main"
+      },
+      "answer": "B",
+      "explanation": "介面參照可指向不同實作者。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "CreditCardPayment 同時具備退款與列印收據能力，應如何宣告？",
+      "options": {
+        "A": "extends Refundable, ReceiptPrintable",
+        "B": "implements Payment",
+        "C": "new Refundable, ReceiptPrintable",
+        "D": "implements Refundable, ReceiptPrintable"
+      },
+      "answer": "D",
+      "explanation": "類別可實作多個介面。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "this.getAmount() 在子類別代表什麼？",
+      "options": {
+        "A": "呼叫目前物件可存取的 getAmount()",
+        "B": "直接存取父類別 private Field",
+        "C": "建立新的 Payment",
+        "D": "呼叫 static main"
+      },
+      "answer": "A",
+      "explanation": "this 可呼叫繼承來的公開 Instance Method。",
+      "practice_group": 10,
+      "source_number": 4
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "question": "使用共同抽象型別的設計價值？",
+      "options": {
+        "A": "取消多型",
+        "B": "所有類別只能有相同方法內容",
+        "C": "呼叫端依賴共同契約，而非各個具體實作",
+        "D": "必須在 Main 寫大量型別判斷"
+      },
+      "answer": "C",
+      "explanation": "新增符合契約的實作時，既有呼叫端通常可繼續使用。",
+      "practice_group": 10,
+      "source_number": 5
+    }
+  ],
+  "chapter_10": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "SOLID 的主要用途？",
+      "options": {
+        "A": "提供新 Java 語法",
+        "B": "改善物件導向設計的可維護性",
+        "C": "保證執行速度變快",
+        "D": "取代編譯器"
+      },
+      "answer": "B",
+      "explanation": "SOLID 是設計原則，不是語法或效能保證。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "本堂深入哪兩項原則？",
+      "options": {
+        "A": "LSP、ISP",
+        "B": "ISP、DIP",
+        "C": "OCP、DIP",
+        "D": "SRP、OCP"
+      },
+      "answer": "D",
+      "explanation": "本堂聚焦 S 與 O。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "初始 CheckoutService 包含哪些工作？",
+      "options": {
+        "A": "驗證、付款、收據與流程",
+        "B": "只有付款",
+        "C": "只有收據",
+        "D": "只有金額驗證"
+      },
+      "answer": "A",
+      "explanation": "多個變動來源集中同一類別。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "正常編譯代表？",
+      "options": {
+        "A": "必定符合 SOLID",
+        "B": "永遠不用修改",
+        "C": "語法通過，不保證好維護",
+        "D": "沒有任何邏輯錯誤"
+      },
+      "answer": "C",
+      "explanation": "可執行與好維護是不同問題。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "重構的主要目的？",
+      "options": {
+        "A": "任意修改輸出需求",
+        "B": "維持既有行為並改善內部結構",
+        "C": "取消所有類別",
+        "D": "增加程式行數"
+      },
+      "answer": "B",
+      "explanation": "保留原本功能是重構的重要條件。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "SRP 的單一職責是指？",
+      "options": {
+        "A": "一個 Field",
+        "B": "一個 Method",
+        "C": "一個主要變更理由",
+        "D": "一個 Object"
+      },
+      "answer": "C",
+      "explanation": "重點是需求變更來源。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "收據格式應主要由誰負責？",
+      "options": {
+        "A": "ReceiptPrinter",
+        "B": "PaymentProcessor",
+        "C": "Main",
+        "D": "CashPayment"
+      },
+      "answer": "A",
+      "explanation": "收據格式是獨立責任。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "類別有兩個相關方法，必然違反 SRP？",
+      "options": {
+        "A": "是，方法只能一個",
+        "B": "是，除非都是 static",
+        "C": "否，因為 SRP 只看 Field",
+        "D": "否，可能服務同一責任"
+      },
+      "answer": "D",
+      "explanation": "同責任的方法可集中。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "本例暫不拆 Validator 的原因？",
+      "options": {
+        "A": "Java 不支援 Validator",
+        "B": "驗證規則簡單且與結帳一起變動",
+        "C": "驗證絕不可拆分",
+        "D": "SRP 禁止驗證"
+      },
+      "answer": "B",
+      "explanation": "依變更需求選擇合理粒度。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "判斷責任混雜應看？",
+      "options": {
+        "A": "檔名長度",
+        "B": "方法是否回傳 int",
+        "C": "不同需求是否頻繁要求修改同一類別",
+        "D": "println 次數"
+      },
+      "answer": "C",
+      "explanation": "觀察需求與修改影響。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "ReceiptPrinter 的主要責任？",
+      "options": {
+        "A": "選擇支付方式",
+        "B": "驗證所有輸入",
+        "C": "建立 Main",
+        "D": "收據輸出"
+      },
+      "answer": "D",
+      "explanation": "收據責任獨立。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "has-a 表示？",
+      "options": {
+        "A": "繼承另一個類別",
+        "B": "持有另一個物件的參照",
+        "C": "一定是抽象類別",
+        "D": "兩個類別相同"
+      },
+      "answer": "B",
+      "explanation": "以組合分工。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "printer 是目前物件的 Field，本課寫法？",
+      "options": {
+        "A": "super.print(amount)",
+        "B": "CheckoutService.print(amount)",
+        "C": "this.printer.print(amount)",
+        "D": "new print(amount)"
+      },
+      "answer": "C",
+      "explanation": "明確取用目前物件成員。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "重構後 Main？",
+      "options": {
+        "A": "可保持不變",
+        "B": "一定要增加付款類別",
+        "C": "必須刪除",
+        "D": "不能編譯"
+      },
+      "answer": "A",
+      "explanation": "公開呼叫規格未改。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "支付分支目前在哪裡？",
+      "options": {
+        "A": "ReceiptPrinter",
+        "B": "Main",
+        "C": "已經消失",
+        "D": "CheckoutService"
+      },
+      "answer": "D",
+      "explanation": "下一步才拆付款責任。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "PaymentProcessor 負責？",
+      "options": {
+        "A": "付款處理",
+        "B": "收據格式",
+        "C": "全部結帳流程",
+        "D": "建立 JVM"
+      },
+      "answer": "A",
+      "explanation": "付款細節集中處理。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "CheckoutService 主要責任？",
+      "options": {
+        "A": "所有支付方式細節",
+        "B": "收據文字",
+        "C": "協調結帳流程",
+        "D": "儲存所有交易"
+      },
+      "answer": "C",
+      "explanation": "服務協調流程。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "process 拋例外且未捕捉，下一行 print？",
+      "options": {
+        "A": "必定執行",
+        "B": "不執行",
+        "C": "執行兩次",
+        "D": "自動退款"
+      },
+      "answer": "B",
+      "explanation": "例外中斷正常流程。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": "checkout 呼叫兩個物件是否必然違反 SRP？",
+      "options": {
+        "A": "一定",
+        "B": "只有 static 不違反",
+        "C": "只能呼叫一次",
+        "D": "不一定"
+      },
+      "answer": "D",
+      "explanation": "看共同責任，而非呼叫次數。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "新增支付方式仍需修改？",
+      "options": {
+        "A": "PaymentProcessor",
+        "B": "ReceiptPrinter",
+        "C": "每個 Java 檔案",
+        "D": "所有 Constructor"
+      },
+      "answer": "A",
+      "explanation": "付款分支仍集中於處理器。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "改收據格式應優先修改？",
+      "options": {
+        "A": "PaymentProcessor",
+        "B": "CashPayment",
+        "C": "ReceiptPrinter",
+        "D": "所有類別"
+      },
+      "answer": "C",
+      "explanation": "分工讓格式變動集中。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "非法金額 -100 預期？",
+      "options": {
+        "A": "正常付款",
+        "B": "自動改成 100",
+        "C": "只印收據",
+        "D": "拋例外，不印收據"
+      },
+      "answer": "D",
+      "explanation": "驗證先於付款。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "不支援 type 應印收據嗎？",
+      "options": {
+        "A": "一定應",
+        "B": "不應",
+        "C": "應印兩次",
+        "D": "與金額無關一定印"
+      },
+      "answer": "B",
+      "explanation": "處理例外中止後續流程。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "驗證重構成效應？",
+      "options": {
+        "A": "測試正常及錯誤流程",
+        "B": "只比較行數",
+        "C": "只檢查 extends",
+        "D": "只看檔案數量"
+      },
+      "answer": "A",
+      "explanation": "測試確認原行為。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "SRP 是否要求每個小動作都拆類別？",
+      "options": {
+        "A": "是",
+        "B": "只能拆成 static",
+        "C": "否，依需求及責任判斷",
+        "D": "越多一定越好"
+      },
+      "answer": "C",
+      "explanation": "過度拆分也有成本。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "OCP 的核心？",
+      "options": {
+        "A": "完全禁止修改任何檔案",
+        "B": "可擴充且盡量不修改穩定程式",
+        "C": "所有方法只能 static",
+        "D": "所有類別必須 abstract"
+      },
+      "answer": "B",
+      "explanation": "保護預期穩定的部分。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "原本新增 mobile 需改？",
+      "options": {
+        "A": "PaymentProcessor 的分支",
+        "B": "ReceiptPrinter",
+        "C": "所有支付類別",
+        "D": "JVM"
+      },
+      "answer": "A",
+      "explanation": "變動集中在分支。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "OCP 是否禁止所有 if？",
+      "options": {
+        "A": "禁止",
+        "B": "只有 main 允許",
+        "C": "只有 static 允許",
+        "D": "不禁止"
+      },
+      "answer": "D",
+      "explanation": "條件判斷仍有適合情境。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "何時特別值得重構？",
+      "options": {
+        "A": "任何一行 if",
+        "B": "每個類別只有一個 Field",
+        "C": "支付種類預期反覆新增",
+        "D": "從未有變動需求"
+      },
+      "answer": "C",
+      "explanation": "針對可預期的變動方向。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "為了建立擴充點，首次重構可修改既有程式嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "可以",
+        "C": "只能新增註解",
+        "D": "只能刪除測試"
+      },
+      "answer": "B",
+      "explanation": "先建立穩定契約，再減少反覆修改。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "PaymentMethod 主要定義？",
+      "options": {
+        "A": "所有付款資料",
+        "B": "收據格式",
+        "C": "全部流程",
+        "D": "共同付款契約"
+      },
+      "answer": "D",
+      "explanation": "介面規範行為。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "PaymentProcessor 目前的工作？",
+      "options": {
+        "A": "用 if 判斷類別",
+        "B": "直接印收據",
+        "C": "呼叫傳入物件的 pay()",
+        "D": "建立所有支付物件"
+      },
+      "answer": "C",
+      "explanation": "由多型選擇實作。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "method 是方法參數，呼叫時？",
+      "options": {
+        "A": "method.pay(amount)",
+        "B": "this.method.pay(amount)",
+        "C": "super.pay(amount)",
+        "D": "PaymentMethod.pay(amount)"
+      },
+      "answer": "A",
+      "explanation": "參數不加 this。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "宣告 PaymentMethod m = new CreditCardPayment(); 後，呼叫 m.pay(500) 會執行哪一版？",
+      "options": {
+        "A": "介面本體",
+        "B": "CreditCardPayment 實作",
+        "C": "CashPayment 實作",
+        "D": "一定編譯失敗"
+      },
+      "answer": "B",
+      "explanation": "實際物件決定執行版本。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "這次 Main 為何要改？",
+      "options": {
+        "A": "因為 interface 不支援 main",
+        "B": "因為 private Field",
+        "C": "因為編譯器要求每章改 Main",
+        "D": "checkout 的參數契約改變"
+      },
+      "answer": "D",
+      "explanation": "首次重構的呼叫端須配合新契約。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "新增 MobilePayment 應？",
+      "options": {
+        "A": "實作 PaymentMethod",
+        "B": "在 CheckoutService 加分支",
+        "C": "改 ReceiptPrinter",
+        "D": "繼承 Main"
+      },
+      "answer": "A",
+      "explanation": "透過契約擴充。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "新增禮物卡後 PaymentProcessor？",
+      "options": {
+        "A": "必須加 if",
+        "B": "保持不變",
+        "C": "必須改參數為 GiftCardPayment",
+        "D": "必須新增 Field"
+      },
+      "answer": "B",
+      "explanation": "多型已能接受新實作。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "Main 可否加入建立新物件的程式？",
+      "options": {
+        "A": "不可以，違反所有 OCP",
+        "B": "只能刪除原程式",
+        "C": "可以",
+        "D": "只能改註解"
+      },
+      "answer": "C",
+      "explanation": "核心流程封閉不等於入口永不修改。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "新實作應遵守？",
+      "options": {
+        "A": "隨意更改方法名稱",
+        "B": "只能有空方法",
+        "C": "只能用 String 回傳",
+        "D": "pay(int amount) 契約"
+      },
+      "answer": "D",
+      "explanation": "維持穩定介面。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "OCP 的實際效益？",
+      "options": {
+        "A": "降低新增種類對既有核心的影響",
+        "B": "保證不用測試",
+        "C": "保證不用寫新類別",
+        "D": "永遠不需修改需求"
+      },
+      "answer": "A",
+      "explanation": "仍須測試新舊功能。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "SRP 與 OCP 是否相同？",
+      "options": {
+        "A": "是",
+        "B": "只差英文名稱",
+        "C": "否，分別處理責任及擴充",
+        "D": "OCP 只用於 Field"
+      },
+      "answer": "C",
+      "explanation": "兩項原則處理不同設計問題。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "使用介面但仍有種類分支，必然符合 OCP？",
+      "options": {
+        "A": "一定",
+        "B": "不一定",
+        "C": "只要 public 即可",
+        "D": "只要有 @Override 即可"
+      },
+      "answer": "B",
+      "explanation": "仍須觀察新增種類是否修改核心。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "金額驗證 if 是否必須刪除？",
+      "options": {
+        "A": "必須",
+        "B": "改成 switch 才符合",
+        "C": "改成 static 才符合",
+        "D": "不必"
+      },
+      "answer": "D",
+      "explanation": "OCP 不是禁止條件判斷。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "只有單一且穩定的收據輸出，是否必須建介面？",
+      "options": {
+        "A": "不必，依需求判斷",
+        "B": "必須",
+        "C": "任何類別都必須",
+        "D": "只有 Main 不必"
+      },
+      "answer": "A",
+      "explanation": "避免沒有實際價值的抽象。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "SRP 重構後仍可能違反 OCP？",
+      "options": {
+        "A": "不可能",
+        "B": "只有 private 類別會",
+        "C": "可以",
+        "D": "只有 static 類別會"
+      },
+      "answer": "C",
+      "explanation": "責任分離不等於擴充封閉。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "最終付款總額？",
+      "options": {
+        "A": "1000",
+        "B": "1150",
+        "C": "950",
+        "D": "1500"
+      },
+      "answer": "B",
+      "explanation": "300+500+200+150=1150。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "修改收據格式主要涉及？",
+      "options": {
+        "A": "PaymentMethod",
+        "B": "四個付款類別",
+        "C": "所有類別",
+        "D": "ReceiptPrinter"
+      },
+      "answer": "D",
+      "explanation": "SRP 將責任集中。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "新增付款類型主要需要？",
+      "options": {
+        "A": "新增介面實作者並由入口使用",
+        "B": "修改所有既有支付類別",
+        "C": "刪除介面",
+        "D": "將所有資料改 public"
+      },
+      "answer": "A",
+      "explanation": "OCP 讓核心穩定。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "methods[i] 透過哪個概念執行不同付款？",
+      "options": {
+        "A": "只靠 static",
+        "B": "建構子多載",
+        "C": "介面多型與動態派發",
+        "D": "陣列索引本身"
+      },
+      "answer": "C",
+      "explanation": "實際物件決定覆寫版本。",
+      "practice_group": 10,
+      "source_number": 4
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "question": "哪個設計最合理？",
+      "options": {
+        "A": "每個 Method 都獨立一個 Class",
+        "B": "按變更理由分工，針對變動點建立契約",
+        "C": "禁止任何 if",
+        "D": "每次新增付款都改所有類別"
+      },
+      "answer": "B",
+      "explanation": "兼顧 SRP、OCP 與簡潔性。",
+      "practice_group": 10,
+      "source_number": 5
+    }
+  ],
+  "chapter_11": [
+    {
+      "id": 1,
+      "type": "single",
+      "question": "SOLID 是什麼？",
+      "options": {
+        "A": "五個物件導向設計原則",
+        "B": "五個 Java 關鍵字",
+        "C": "五種迴圈語法",
+        "D": "五種資料型態"
+      },
+      "answer": "A",
+      "explanation": "它是幫助設計與維護程式的觀念，不是 Java 新語法。",
+      "practice_group": 1,
+      "source_number": 1
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "question": "目前 PaymentProcessor 接收哪個型別？",
+      "options": {
+        "A": "CashPayment",
+        "B": "PaymentMethod",
+        "C": "String",
+        "D": "ReceiptPrinter"
+      },
+      "answer": "B",
+      "explanation": "參數是共同介面 PaymentMethod，因此能接收不同實作物件。",
+      "practice_group": 1,
+      "source_number": 2
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "question": "修改收據格式主要與哪個原則最有關？",
+      "options": {
+        "A": "LSP",
+        "B": "DIP",
+        "C": "SRP",
+        "D": "ISP"
+      },
+      "answer": "C",
+      "explanation": "SRP 將收據格式的責任集中在 ReceiptPrinter。",
+      "practice_group": 1,
+      "source_number": 3
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "question": "新增支付方式盡量不改核心流程，是哪項原則？",
+      "options": {
+        "A": "ISP",
+        "B": "LSP",
+        "C": "SRP",
+        "D": "OCP"
+      },
+      "answer": "D",
+      "explanation": "OCP 強調對擴充開放，對既有穩定程式的反覆修改封閉。",
+      "practice_group": 1,
+      "source_number": 4
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "question": "若兩個付款類別都實作 PaymentMethod，是否一定都符合設計需求？",
+      "options": {
+        "A": "不一定，還要看行為是否符合承諾",
+        "B": "一定，因為 Java 能編譯",
+        "C": "一定，只要有 @Override",
+        "D": "不能使用介面型別"
+      },
+      "answer": "A",
+      "explanation": "編譯器只能確認部分語法規格；行為是否真的正確要由契約與測試確認。",
+      "practice_group": 1,
+      "source_number": 5
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "question": "LSP 最重視什麼？",
+      "options": {
+        "A": "所有類別名稱相同",
+        "B": "替換後仍符合原本的行為契約",
+        "C": "所有方法都回傳 int",
+        "D": "每個物件輸出文字完全一樣"
+      },
+      "answer": "B",
+      "explanation": "不同物件可以有不同實作，但不能破壞共同的行為承諾。",
+      "practice_group": 2,
+      "source_number": 1
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "question": "PreviewPayment 為什麼能編譯？",
+      "options": {
+        "A": "因為沒有 pay 方法",
+        "B": "因為 CheckoutService 自動完成付款",
+        "C": "因為它實作正確的方法簽章",
+        "D": "因為 void 一定代表付款成功"
+      },
+      "answer": "C",
+      "explanation": "Java 可辨識方法簽章是否符合介面，但不能自行判斷業務意義。",
+      "practice_group": 2,
+      "source_number": 2
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "question": "PreviewPayment 的行為問題是？",
+      "options": {
+        "A": "沒有使用 static",
+        "B": "類別名稱太長",
+        "C": "印收據太慢",
+        "D": "沒有付款就正常返回"
+      },
+      "answer": "D",
+      "explanation": "結帳流程把正常返回視為完成付款，因而錯誤印出收據。",
+      "practice_group": 2,
+      "source_number": 3
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "question": "合法付款因餘額不足、依事先約定拋出例外，必然違反 LSP 嗎？",
+      "options": {
+        "A": "不必然，須看是否符合契約",
+        "B": "一定違反",
+        "C": "只有現金才不違反",
+        "D": "只要有例外就不能 implements"
+      },
+      "answer": "A",
+      "explanation": "契約可規定失敗時的處理方式，並不承諾所有交易必定成功。",
+      "practice_group": 2,
+      "source_number": 4
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "question": "不同付款方式的輸出文字必須完全相同嗎？",
+      "options": {
+        "A": "是，所有字元必須相同",
+        "B": "否，應遵守共同付款承諾即可",
+        "C": "是，否則不能呼叫 pay",
+        "D": "否，所以可不付款"
+      },
+      "answer": "B",
+      "explanation": "現金、信用卡的做法與文字可以不同，但都必須完成指定付款或正確表示失敗。",
+      "practice_group": 2,
+      "source_number": 5
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "question": "修正後 PreviewPayment 應做什麼？",
+      "options": {
+        "A": "成為 CashPayment 子類別",
+        "B": "保留假的 pay",
+        "C": "使用獨立 preview 方法",
+        "D": "讓結帳服務印兩次收據"
+      },
+      "answer": "C",
+      "explanation": "預覽不是付款行為，所以不要硬實作付款介面。",
+      "practice_group": 3,
+      "source_number": 1
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "question": "修正後將 PreviewPayment 傳給 checkout()，會發生什麼？",
+      "options": {
+        "A": "正常付款",
+        "B": "自動轉成 CashPayment",
+        "C": "自動呼叫 preview",
+        "D": "編譯錯誤"
+      },
+      "answer": "D",
+      "explanation": "checkout 的參數型別是 PaymentMethod，而 PreviewPayment 不再實作它。",
+      "practice_group": 3,
+      "source_number": 2
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "question": "PointsPayment 可以傳給 checkout()，主要因為？",
+      "options": {
+        "A": "它實作 PaymentMethod 並遵守付款契約",
+        "B": "它和 Main 同名",
+        "C": "它使用 static",
+        "D": "它繼承 ReceiptPrinter"
+      },
+      "answer": "A",
+      "explanation": "型別符合只是第一步，行為也要符合約定。",
+      "practice_group": 3,
+      "source_number": 3
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "question": "LSP 主要是在檢查哪一件事？",
+      "options": {
+        "A": "每個物件有相同欄位數量",
+        "B": "物件替換後能否維持契約",
+        "C": "禁止 if",
+        "D": "所有類別只可有一個方法"
+      },
+      "answer": "B",
+      "explanation": "本質是替換安全性，不是語法或程式行數。",
+      "practice_group": 3,
+      "source_number": 4
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "question": "預覽執行後，合理的結果是？",
+      "options": {
+        "A": "印出成功付款收據",
+        "B": "直接呼叫 PaymentProcessor",
+        "C": "顯示預覽但不產生付款收據",
+        "D": "立即清空所有付款紀錄"
+      },
+      "answer": "C",
+      "explanation": "預覽和正式付款是不同工作。",
+      "practice_group": 3,
+      "source_number": 5
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "question": "所有付款實作都能編譯，但其中一種未付款就印收據。最直接要檢查什麼？",
+      "options": {
+        "A": "LSP 的行為契約",
+        "B": "是否有 main 方法",
+        "C": "是否有 private Field",
+        "D": "是否將所有方法改成 static"
+      },
+      "answer": "A",
+      "explanation": "型別吻合不夠，正常返回還須代表完成約定的付款。",
+      "practice_group": 4,
+      "source_number": 1
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "question": "試算物流運費時，宅配回傳 100 元、超商取貨回傳 60 元，兩者都遵守 LSP 嗎？",
+      "options": {
+        "A": "不遵守，結果必須相同",
+        "B": "可以，只要都符合非負且同一幣別單位的共同契約",
+        "C": "只有費用較低的符合",
+        "D": "只有第一種實作符合"
+      },
+      "answer": "B",
+      "explanation": "LSP 要求行為符合約定，不要求不同實作的計算結果完全相同。",
+      "practice_group": 4,
+      "source_number": 2
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "question": "如果某種物流回傳 -50，但規格要求非負運費，問題是什麼？",
+      "options": {
+        "A": "介面不能有回傳值",
+        "B": "運費不能使用 int",
+        "C": "實作破壞共同契約",
+        "D": "不能有多個物流實作"
+      },
+      "answer": "C",
+      "explanation": "結帳程式預期收到合法非負運費；不應偷偷改變回傳結果的意義。",
+      "practice_group": 4,
+      "source_number": 3
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "question": "加入 BankTransferPayment 後，為何一般不必為它另寫一套 checkout()？",
+      "options": {
+        "A": "銀行付款比較簡單",
+        "B": "結帳服務知道所有銀行名稱",
+        "C": "它一定永遠不會失敗",
+        "D": "它符合 PaymentMethod 規格，既有流程可安全使用"
+      },
+      "answer": "D",
+      "explanation": "共同行為契約讓現有程式能處理不同符合規格的實作。",
+      "practice_group": 4,
+      "source_number": 4
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "question": "新增付款類別不改核心屬於 OCP；新類別可安全取代原實作則對應？",
+      "options": {
+        "A": "LSP",
+        "B": "ISP",
+        "C": "只有 SRP",
+        "D": "Java 編譯器功能"
+      },
+      "answer": "A",
+      "explanation": "OCP 強調擴充時少改核心，LSP 強調替換後不能破壞共同約定。",
+      "practice_group": 4,
+      "source_number": 5
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "question": "ISP 的主要目的是？",
+      "options": {
+        "A": "讓所有 class 共用一個最大介面",
+        "B": "讓每個介面都禁止方法",
+        "C": "要求所有實作功能一致",
+        "D": "避免使用者依賴不需要的方法"
+      },
+      "answer": "D",
+      "explanation": "依使用需求切割介面，不強迫不相關類別實作額外能力。",
+      "practice_group": 5,
+      "source_number": 1
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "question": "只有信用卡支援自動刷退時，應把退款方法放在？",
+      "options": {
+        "A": "獨立的 RefundablePayment 介面",
+        "B": "Main 的 static 方法",
+        "C": "所有付款類別都必須實作的 PaymentMethod",
+        "D": "ReceiptPrinter"
+      },
+      "answer": "A",
+      "explanation": "自動刷退是額外能力，和所有付款方式共通的付款不同。",
+      "practice_group": 5,
+      "source_number": 2
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "question": "一個 Class 可以實作兩個介面嗎？",
+      "options": {
+        "A": "不可以",
+        "B": "可以",
+        "C": "只能在抽象類別中使用",
+        "D": "只能在 main 中使用"
+      },
+      "answer": "B",
+      "explanation": "Java 允許一個類別實作多個介面。",
+      "practice_group": 5,
+      "source_number": 3
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "question": "為所有不會飛的攻擊技能硬補一個 fly()，反映什麼問題？",
+      "options": {
+        "A": "陣列索引過大",
+        "B": "變數必須 static",
+        "C": "介面可能要求了不需要的能力",
+        "D": "main 無法執行"
+      },
+      "answer": "C",
+      "explanation": "將不同能力綁在同一介面，讓使用者被迫依賴與自己無關的方法。",
+      "practice_group": 5,
+      "source_number": 4
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "question": "是否應把介面全部拆成只有一個方法？",
+      "options": {
+        "A": "一定要拆",
+        "B": "只要方法多於兩個就要拆",
+        "C": "不能拆任何介面",
+        "D": "不一定，應依使用需求與責任判斷"
+      },
+      "answer": "D",
+      "explanation": "ISP 重點不是方法數量，而是使用者是否需要這些方法。",
+      "practice_group": 5,
+      "source_number": 5
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "question": "實作兩個介面的正確寫法？",
+      "options": {
+        "A": "implements PaymentMethod, RefundablePayment",
+        "B": "extends PaymentMethod, RefundablePayment",
+        "C": "implements PaymentMethod extends RefundablePayment",
+        "D": "interface PaymentMethod, RefundablePayment"
+      },
+      "answer": "A",
+      "explanation": "implements 後面用逗號列出介面名稱。",
+      "practice_group": 6,
+      "source_number": 1
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "question": "退款服務最適合依賴哪種參數型別？",
+      "options": {
+        "A": "PaymentMethod",
+        "B": "RefundablePayment",
+        "C": "CashPayment",
+        "D": "ReceiptPrinter"
+      },
+      "answer": "B",
+      "explanation": "只需要退款能力，不應依賴所有付款方法。",
+      "practice_group": 6,
+      "source_number": 2
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "question": "CashPayment 可否不實作 refund()？",
+      "options": {
+        "A": "不可，所有 class 都要退款",
+        "B": "不可，因為有 PaymentMethod",
+        "C": "可以，它沒有實作 RefundablePayment",
+        "D": "只有把 pay 改成 static 才可以"
+      },
+      "answer": "C",
+      "explanation": "CashPayment 只需提供 PaymentMethod 的方法。",
+      "practice_group": 6,
+      "source_number": 3
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "question": "PaymentMethod payment = card; 後可直接呼叫 payment.refund(100) 嗎？",
+      "options": {
+        "A": "可，因為 card 是信用卡",
+        "B": "可，因為退款金額合法",
+        "C": "可，任何變數都能退款",
+        "D": "不可，PaymentMethod 沒有定義 refund()"
+      },
+      "answer": "D",
+      "explanation": "可呼叫方法由參考變數的宣告型別決定；runtime 再決定覆寫的實作。",
+      "practice_group": 6,
+      "source_number": 4
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "question": "FlyingService 的 practice() 應接收？",
+      "options": {
+        "A": "FlySkill",
+        "B": "AttackSkill",
+        "C": "PikachuSkill",
+        "D": "TrainingRecorder"
+      },
+      "answer": "A",
+      "explanation": "飛行服務只需要飛行能力，不需要攻擊能力。",
+      "practice_group": 6,
+      "source_number": 5
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "question": "只支援付款的 BarcodePayment 需要實作 refund() 嗎？",
+      "options": {
+        "A": "必須，任何付款類別都有退款",
+        "B": "不需要，只實作 PaymentMethod",
+        "C": "必須，否則不能編譯",
+        "D": "必須繼承 CreditCardPayment"
+      },
+      "answer": "B",
+      "explanation": "付款和退款介面已隔離，只需實作真正支援的能力。",
+      "practice_group": 7,
+      "source_number": 1
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "question": "行動支付新增退款能力，應修改哪些既有類別？",
+      "options": {
+        "A": "所有付款類別",
+        "B": "CheckoutService、RefundService 及 CashPayment",
+        "C": "MobilePayment 實作 RefundablePayment；外部補測試即可",
+        "D": "所有實作者和兩個介面都重寫"
+      },
+      "answer": "C",
+      "explanation": "RefundService 已依賴 RefundablePayment，可直接接收新增該能力的行動支付物件。",
+      "practice_group": 7,
+      "source_number": 2
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "question": "門市只查庫存，最適合依賴什麼？",
+      "options": {
+        "A": "StockOperator",
+        "B": "所有採購功能",
+        "C": "StockReader 與所有出貨方法",
+        "D": "StockReader"
+      },
+      "answer": "D",
+      "explanation": "查詢程式只需庫存查詢能力，不必依賴入庫、出庫操作。",
+      "practice_group": 7,
+      "source_number": 3
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "question": "哪些方法適合放在 StockOperator？",
+      "options": {
+        "A": "相關使用者需要的入庫與出庫方法",
+        "B": "所有庫存、採購與報表的所有方法",
+        "C": "只能有一個方法",
+        "D": "所有公司系統的操作"
+      },
+      "answer": "A",
+      "explanation": "ISP 依使用需求切分介面，不是規定介面只能包含一個方法。",
+      "practice_group": 7,
+      "source_number": 4
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "question": "ButterfreeSkill 同時實作 AttackSkill、FlySkill，EeveeSkill 是否也要跟著增加 fly()？",
+      "options": {
+        "A": "必須，兩個角色同樣是攻擊技能",
+        "B": "不必，伊布只需要攻擊能力",
+        "C": "必須加一個假的飛行方法",
+        "D": "必須改成抽象類別"
+      },
+      "answer": "B",
+      "explanation": "不同技能可以選擇需要的能力，與其無關的類別不受影響。",
+      "practice_group": 7,
+      "source_number": 5
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "question": "CheckoutService 為何依賴 ReceiptPrinter？",
+      "options": {
+        "A": "因為兩個 class 同名",
+        "B": "因為它需要使用 ReceiptPrinter 的方法及物件",
+        "C": "因為 ReceiptPrinter 有 main",
+        "D": "因為它 extends ReceiptPrinter"
+      },
+      "answer": "B",
+      "explanation": "使用另一個類別來完成工作，就產生依賴。",
+      "practice_group": 8,
+      "source_number": 1
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "question": "本例高階業務流程是哪個類別？",
+      "options": {
+        "A": "ReceiptPrinter",
+        "B": "DigitalReceipt",
+        "C": "CheckoutService",
+        "D": "CreditCardPayment"
+      },
+      "answer": "C",
+      "explanation": "CheckoutService 協調驗證、支付與收據流程。",
+      "practice_group": 8,
+      "source_number": 2
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "question": "在 DIP 中，核心流程與具體收據實作適合共同依賴什麼？",
+      "options": {
+        "A": "Main",
+        "B": "某款印表機",
+        "C": "所有付款類別",
+        "D": "Receipt 介面"
+      },
+      "answer": "D",
+      "explanation": "介面提供共通規格，降低核心對特定收據實作的依賴。",
+      "practice_group": 8,
+      "source_number": 3
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "question": "DIP 的反轉，是指？",
+      "options": {
+        "A": "高階與細節改為依賴抽象規格",
+        "B": "讓 println 先執行",
+        "C": "將所有方法改 static",
+        "D": "先印收據再付款"
+      },
+      "answer": "A",
+      "explanation": "調整程式碼依賴關係，不是倒轉執行時間。",
+      "practice_group": 8,
+      "source_number": 4
+    },
+    {
+      "id": 40,
+      "type": "single",
+      "question": "是否所有 new 都應該刪除？",
+      "options": {
+        "A": "一定，Java 不可建立物件",
+        "B": "不必，仍需要在適當位置建立物件",
+        "C": "只有 Main 不能 new",
+        "D": "只能刪除建構子"
+      },
+      "answer": "B",
+      "explanation": "通常由外部組裝物件；對穩定簡單的依賴也不一定要抽象化。",
+      "practice_group": 8,
+      "source_number": 5
+    },
+    {
+      "id": 41,
+      "type": "single",
+      "question": "CheckoutService 的收據 Field 最適合宣告為？",
+      "options": {
+        "A": "DigitalReceipt",
+        "B": "String",
+        "C": "Receipt",
+        "D": "CreditCardPayment"
+      },
+      "answer": "C",
+      "explanation": "使用 Receipt 共同規格，讓不同收據實作都能被傳入。",
+      "practice_group": 9,
+      "source_number": 1
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "question": "this.receipt = receipt; 的左邊是什麼？",
+      "options": {
+        "A": "Main 的區域變數",
+        "B": "介面名稱",
+        "C": "另一個新物件",
+        "D": "目前 CheckoutService 物件的 Field"
+      },
+      "answer": "D",
+      "explanation": "右邊是建構子參數，把其參考指定給目前物件的成員。",
+      "practice_group": 9,
+      "source_number": 2
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "question": "誰決定紙本或電子收據？",
+      "options": {
+        "A": "Main 建立實作並傳進建構子",
+        "B": "PaymentProcessor 自動決定",
+        "C": "Receipt 介面自行 new",
+        "D": "JVM 隨機決定"
+      },
+      "answer": "A",
+      "explanation": "外部組裝並指定需要的實作，核心流程不用綁定特定類別。",
+      "practice_group": 9,
+      "source_number": 3
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "question": "DIP 與 DI 的差異是？",
+      "options": {
+        "A": "兩者都是 Java 關鍵字",
+        "B": "DIP 是設計原則，DI 是提供外部依賴的做法",
+        "C": "DI 必須使用 Spring",
+        "D": "DIP 只能使用抽象類別"
+      },
+      "answer": "B",
+      "explanation": "DI 可協助實現 DIP，但傳入具體類別不必然符合 DIP。",
+      "practice_group": 9,
+      "source_number": 4
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "question": "改完建構子後，new CheckoutService() 的結果？",
+      "options": {
+        "A": "自動建立 ReceiptPrinter",
+        "B": "自動建立 DigitalReceipt",
+        "C": "編譯錯誤，因為缺少 Receipt 參數",
+        "D": "正常但不印收據"
+      },
+      "answer": "C",
+      "explanation": "本課新版類別只有接收 Receipt 的建構子。",
+      "practice_group": 9,
+      "source_number": 5
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "question": "新增 EmailReceipt 時，需要改 CheckoutService 嗎？",
+      "options": {
+        "A": "需要在 checkout() 裡加 if",
+        "B": "需要改付款驗證",
+        "C": "不需要，Receipt 規格已能支援",
+        "D": "需要改成 EmailReceipt 欄位"
+      },
+      "answer": "C",
+      "explanation": "核心流程使用 Receipt 抽象，而非綁定收據的具體類別。",
+      "practice_group": 10,
+      "source_number": 1
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "question": "改用另一種收據，應在哪裡選擇實作？",
+      "options": {
+        "A": "修改所有收據實作者",
+        "B": "修改 PaymentMethod",
+        "C": "在 checkout() 檢查類別名稱",
+        "D": "建立 CheckoutService 時由外部傳入需要的 Receipt"
+      },
+      "answer": "D",
+      "explanation": "外部組裝物件並進行建構子注入，核心流程不需知道每個細節類別。",
+      "practice_group": 10,
+      "source_number": 2
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "question": "測試時不想真的呼叫 AI API，可以怎麼做？",
+      "options": {
+        "A": "傳入符合 AIService 規格的測試物件",
+        "B": "把所有業務程式刪除",
+        "C": "每次呼叫都改寫客服流程",
+        "D": "不使用任何介面"
+      },
+      "answer": "A",
+      "explanation": "測試物件可提供固定結果，核心仍按照共同規格工作。",
+      "practice_group": 10,
+      "source_number": 3
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "question": "真實系統從一種 AI API 切到另一種，是否總是只需改一行？",
+      "options": {
+        "A": "是，API 一定完全一樣",
+        "B": "不一定，需要開發適配實作及處理差異並測試",
+        "C": "是，因為 DIP 可直接搬移所有 API",
+        "D": "不可以替換任何外部服務"
+      },
+      "answer": "B",
+      "explanation": "DIP 讓改動儘量集中，而不是免除外部整合與測試工作。",
+      "practice_group": 10,
+      "source_number": 4
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "question": "DIP、DI、OCP 在本章如何配合？",
+      "options": {
+        "A": "三者是完全相同的原則",
+        "B": "DIP 禁止所有 new",
+        "C": "依賴 Receipt（DIP）、傳入實作（DI），使新增方式時核心盡量不改（OCP）",
+        "D": "DI 必須使用框架，OCP 不能測試"
+      },
+      "answer": "C",
+      "explanation": "三者是不同概念；共同使用有助於降低耦合及改善擴充方式。",
+      "practice_group": 10,
+      "source_number": 5
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "question": "TestReceipt 的作用是什麼？",
+      "options": {
+        "A": "真的傳送電子發票",
+        "B": "處理退款",
+        "C": "新增付款方式",
+        "D": "記住收據呼叫次數及最後金額以驗證流程"
+      },
+      "answer": "D",
+      "explanation": "它是測試用物件，方便在不使用實際設備時驗證流程。",
+      "practice_group": 11,
+      "source_number": 1
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "question": "一筆 300 元成功、一筆 -100 元失敗後，收據次數應為何？",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "非法金額在付款前就被拒絕，所以只有第一筆產生收據。",
+      "practice_group": 11,
+      "source_number": 2
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "question": "DeclinedPayment 依契約拋出交易遭拒例外，後續應？",
+      "options": {
+        "A": "仍印成功收據",
+        "B": "不應產生該筆付款收據",
+        "C": "直接改成現金付款",
+        "D": "自動把金額加倍"
+      },
+      "answer": "B",
+      "explanation": "付款失敗不能當成功，例外會中止 checkout 後續正常流程。",
+      "practice_group": 11,
+      "source_number": 3
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "question": "為何能不修改 CheckoutService 就傳入 TestReceipt？",
+      "options": {
+        "A": "因為 TestReceipt 是 static",
+        "B": "因為已經刪除 checkout",
+        "C": "因為它實作 Receipt 且外部可傳入",
+        "D": "因為 Java 自動建立所有類別"
+      },
+      "answer": "C",
+      "explanation": "透過抽象與建構子注入，可在不同環境替換實作。",
+      "practice_group": 11,
+      "source_number": 4
+    },
+    {
+      "id": 55,
+      "type": "single",
+      "question": "下列哪個是容易踩到 DIP 問題的寫法？",
+      "options": {
+        "A": "Main 建立 ReceiptPrinter",
+        "B": "CheckoutService 接收 Receipt 建構子參數",
+        "C": "TestReceipt implements Receipt",
+        "D": "核心服務內寫死 new ReceiptPrinter()"
+      },
+      "answer": "D",
+      "explanation": "核心服務仍直接依賴指定實作，替換時往往需要修改核心。",
+      "practice_group": 11,
+      "source_number": 5
+    },
+    {
+      "id": 56,
+      "type": "single",
+      "question": "結帳流程接受新的 PaymentMethod，而新類別假裝成功，首先應檢查？",
+      "options": {
+        "A": "OCP 是否禁用 if",
+        "B": "LSP 行為契約",
+        "C": "Java 是否缺少 static",
+        "D": "ISP 是否要增加退款"
+      },
+      "answer": "B",
+      "explanation": "能擴充不代表替換安全；假裝成功違反共同承諾。",
+      "practice_group": 12,
+      "source_number": 1
+    },
+    {
+      "id": 57,
+      "type": "single",
+      "question": "比雕需要攻擊及飛行，皮卡丘只需攻擊，適合如何設計？",
+      "options": {
+        "A": "將兩種能力全部塞入 AttackSkill",
+        "B": "讓皮卡丘的 fly() 留空",
+        "C": "分開 AttackSkill 和 FlySkill，依能力實作",
+        "D": "刪除所有介面"
+      },
+      "answer": "C",
+      "explanation": "這是 ISP 的應用：使用者只需依賴必要能力。",
+      "practice_group": 12,
+      "source_number": 2
+    },
+    {
+      "id": 58,
+      "type": "single",
+      "question": "若新增一種收據，CheckoutService 只依賴 Receipt，哪個原則最直接說明這個依賴設計？",
+      "options": {
+        "A": "SRP",
+        "B": "LSP",
+        "C": "ISP",
+        "D": "DIP"
+      },
+      "answer": "D",
+      "explanation": "核心依賴抽象，由外部提供具體收據物件。",
+      "practice_group": 12,
+      "source_number": 3
+    },
+    {
+      "id": 59,
+      "type": "single",
+      "question": "想改教練紀錄顯示內容，應修改？",
+      "options": {
+        "A": "TeacherTrainingLog",
+        "B": "TrainingService",
+        "C": "AttackProcessor",
+        "D": "FlySkill"
+      },
+      "answer": "A",
+      "explanation": "SRP 將紀錄格式集中在對應紀錄類別。",
+      "practice_group": 12,
+      "source_number": 4
+    },
+    {
+      "id": 60,
+      "type": "single",
+      "question": "哪個做法最合理地兼顧 SOLID？",
+      "options": {
+        "A": "要求每種 Skill 都能飛",
+        "B": "分工清楚、契約一致、介面適切、核心依賴抽象",
+        "C": "每增加 Skill 就修改 AttackProcessor",
+        "D": "只要能執行就不需要測試"
+      },
+      "answer": "B",
+      "explanation": "SOLID 旨在讓程式正確、易擴充且方便維護，不是增加不必要的 Class。",
+      "practice_group": 12,
+      "source_number": 5
+    }
+  ]
+}
