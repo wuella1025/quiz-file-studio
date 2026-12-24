@@ -508,6 +508,7 @@ async function initializeSite(){
   const originalSelection=activeSubject();
   for(const [expectedId,url] of [
     ['java-midterm','data/java-midterm.json'],
+    ['java-final','data/java-final.json'],
     ['computer-literacy-midterm-150','data/embedded-midterm.json'],
     ['work-study-ergonomics-midterm','data/ergonomics-midterm.json']
   ]){
