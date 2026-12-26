@@ -6,37 +6,41 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:; font-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'" />
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f8ff" />
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1219" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#090d15" />
   <title>題檔即練｜動態刷題工具</title>
   <meta name="application-version" content="2026-11-01-no-drive-unified-import" />
-  <link rel="stylesheet" href="css/style.css?v=20261226-images" />
-  
-  
-  
+  <link rel="stylesheet" href="css/style.css?v=20261226-pet4" />
 </head>
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <div class="brand"><span class="brand-mark">刷</span><div><strong>題檔即練</strong><small>學生題庫轉刷題工具</small></div></div>
-      <div class="subject-tag"><span class="subject-dot"></span>個人題庫</div>
+      <div class="brand">題檔即練</div>
+      <div class="subject-tag"></div>
       <nav class="nav" aria-label="主要導覽">
-        <button class="nav-item active" data-page="dashboard" type="button"><span>▦</span> 首頁儀表板</button>
-        <button class="nav-item" data-page="bank" type="button"><span>▤</span> 題庫瀏覽</button>
-        <button class="nav-item" data-page="practice" type="button"><span>✎</span> 題庫練習</button>
-        <button class="nav-item" data-page="wrong" type="button"><span>◇</span> 錯題本</button>
-        <button class="nav-item" data-page="favorites" type="button"><span>☆</span> 收藏題目</button>
-        <button class="nav-item" data-page="stats" type="button"><span>▥</span> 學習統計</button>
-        <button class="nav-item" data-page="settings" type="button"><span>⚙</span> 題庫設定</button>
+        <button class="nav-item active in-tabbar" data-page="dashboard" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>首頁</button>
+        <button class="nav-item in-tabbar" data-page="practice" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13.500 6.500l4 4"/></svg>練習</button>
+        <button class="nav-item in-tabbar" data-page="wrong" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9l6 6M15 9l-6 6"/></svg>錯題本</button>
+        <button class="nav-item in-tabbar" data-page="stats" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></svg>學習統計</button>
+        <button class="nav-item" data-page="favorites" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.500 5.100 5.600.8-4 4 .9 5.600-5-2.700-5 2.700.9-5.600-4-4 5.600-.8z"/></svg>收藏題目</button>
+        <button class="nav-item" data-page="bank" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>題庫瀏覽</button>
+        <button class="nav-item" data-page="settings" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>題庫設定</button>
       </nav>
-      <div class="sidebar-note">題檔即練 · 個人學習與題庫管理</div>
+      <div class="pet-box" id="petBox" hidden></div>
     </aside>
     <div class="backdrop" id="backdrop" hidden></div>
     <div class="main-area">
-      <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">☰</button><span class="top-subject">個人題庫</span><span class="top-label">個人學習空間</span><button class="btn btn-secondary focus-home-button" id="focusHomeButton" type="button" hidden>← 返回首頁</button></header>
-      <main class="content" id="content" tabindex="-1"><p class="loading">正在檢查本機題庫…</p></main>
+      <header class="topbar"><div class="subject-tag"></div></header>
+      <main class="content" id="content" tabindex="-1"><p class="loading">正在載入題庫…</p></main>
     </div>
   </div>
+  <nav class="tabbar" aria-label="手機導覽">
+    <button class="active" data-page="dashboard" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>首頁</button>
+    <button data-page="practice" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13.500 6.500l4 4"/></svg>練習</button>
+    <button data-page="wrong" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9l6 6M15 9l-6 6"/></svg>錯題</button>
+    <button data-page="stats" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16l4-5 3 3 5-7"/></svg>統計</button>
+    <button id="menuToggle" type="button" aria-expanded="false" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>更多</button>
+  </nav>
   <script src="js/vendor/jszip.min.js"></script>
-  <script type="module" src="js/app.js?v=20261226-images"></script>
+  <script type="module" src="js/app.js?v=20261226-pet4"></script>
 </body>
 </html>
