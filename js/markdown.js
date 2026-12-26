@@ -1,10 +1,12 @@
-/** Escaped Markdown renderer. No raw HTML, images or embedded scripts. */
+/** Escaped Markdown renderer. No raw HTML or embedded scripts; images only from this site's images/ folder. */
 const escapeHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function inline(src){
   // Escape HTML first; links only allow http(s), mailto, and relative paths.
   let s=escapeHtml(src);
   const codes=[];
   s=s.replace(/`([^`\n]+)`/g,(_,v)=>{const i=codes.push(`<code>${v}</code>`)-1;return `\u0001${i}\u0002`;});
+  // 圖片只允許本站 images/ 資料夾內的檔案，不載入外部圖片。
+  s=s.replace(/!\[([^\]\n]*)\]\((images\/[a-z0-9_-]+\/[a-z0-9_-]+\.(?:png|jpg|webp))\)/g,(_,alt,src)=>{const i=codes.push(`<img class="inline-image" src="${src}" alt="${alt}">`)-1;return `\u0001${i}\u0002`;});
   s=s.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g,(_,label,target)=>{
     const url=target.replace(/&amp;/g,'&');
     if(!/^(https?:\/\/|mailto:|\.?\.?\/|#)/i.test(url))return label;

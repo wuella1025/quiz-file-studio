@@ -23,7 +23,9 @@ export function learningStatistics(bank,progress={},history=[]){
   const mistakeQuestions=sections.reduce((n,s)=>n+s.mistakes,0);
   const mastered=sections.reduce((n,s)=>n+s.mastered,0);
   const corrected=bank.questions.filter(q=>count(progress[q.id]?.wrong)>0&&progress[q.id]?.corrected===true&&!progress[q.id]?.mastered).length;
-  const averageSession=sessions.length ? sessions.reduce((n,h)=>n+h.accuracy,0)/sessions.length : null;
-  const bestSession=sessions.length ? Math.max(...sessions.map(h=>h.accuracy)) : null;
+  // 一題都沒作答的練習不列入平均與最高成績。
+  const scored=sessions.filter(h=>h.answered>0);
+  const averageSession=scored.length ? scored.reduce((n,h)=>n+h.accuracy,0)/scored.length : null;
+  const bestSession=scored.length ? Math.max(...scored.map(h=>h.accuracy)) : null;
   return {total:bank.questions.length,practiced,remaining:bank.questions.length-practiced,attempts,correct,wrongAttempts:attempts-correct,accuracy:percent(correct,attempts),sections,mistakeQuestions,mastered,corrected,pending:mistakeQuestions-mastered,averageSession,bestSession,sessions,lastSession:sessions.at(-1)||null,favorites:bank.questions.filter(q=>progress[q.id]?.favorite).length};
 }
