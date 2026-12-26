@@ -3,7 +3,7 @@ import { parseQuestionZip, saveMedia, getMedia, clearMedia, setMediaSubject, exp
 import { readImportedBank, validateImportedBank, saveImportedBank, removeImportedBank, removeAllImportedBanks, removeSubject, hiddenBuiltins, hideBuiltins, resetLearning, storedInfo, migrateLegacy, listSubjects, activeSubject, setActiveSubject, subjectIdForBank, registerSubject, unhideBuiltin, createBackup, validateBackup, restoreBackup } from './dataManagement.js';
 import { loadProgress, saveProgress, loadSession, saveSession, loadHistory, addHistory, deleteHistory, deleteQuestionRecord } from './storage.js';
 import { learningStatistics } from './statistics.js?v=20261226-archive';
-import { isPetHidden, setPetHidden, petSay } from './pet.js?v=20261226-pet4';
+import { isPetHidden, setPetHidden, petSay } from './pet.js?v=20261226-pet5';
 import { candidates, selectQuestions, grade, recordAnswer, finalizeDraftAnswers, sessionResult, mistakeStatus, toggleFavorite, setFavoriteNote, markCorrected } from './practice.js';
 
 const BUILD_ID = '2026-11-01-mobile-bank-scroll-fix';
@@ -60,7 +60,9 @@ function updatePet(){
   return petSay(`答對 ${r.correct} 題，做得不錯！`,'is-smile');
  }
  if(state.page==='wrong')return st.pending?petSay('我也在看這幾題，一次弄懂一題就好。','is-read'):petSay('目前沒有待複習的錯題。','is-smile');
- const last=st.lastSession?Math.floor((Date.now()-Date.parse(st.lastSession.finishedAt))/86400000):0;
+ // 「幾天沒見」看所有科目最近一次結算，不只目前這一科。
+ const times=listSubjects().flatMap(x=>loadHistory(x.id)).map(h=>Date.parse(h?.finishedAt)).filter(Number.isFinite);
+ const last=times.length?Math.floor((Date.now()-Math.max(...times))/86400000):0;
  if(last>=3)return petSay(`${last} 天沒見，你來了！先練 5 題吧。`,'is-wave');
  if(state.session&&!state.session.finished)return petSay(`上次停在第 ${state.session.index+1} 題，從這裡接著做。`,'is-point');
  if(!st.practiced)return petSay('嗨，先練 5 題看看吧！','is-wave');
@@ -336,7 +338,8 @@ function settingsPage(){
  `<section class="panel settings-group" id="bankManagement"><h2>匯入題庫</h2><p class="muted">選擇 JSON 或 ZIP 題庫。同一科會更新題目，新的科目會另外加入。作答紀錄都會保留，但更新的那一科若有未完成的練習會結束。</p><label class="input-label" for="bankUpload">題庫檔案<input class="field" type="file" id="bankUpload" accept=".json,.zip,application/json,application/zip"></label><button class="btn" id="bankImport" type="button">匯入題庫</button><p class="small-note" id="bankImportMessage" role="status" aria-live="polite"></p></section>`+
  `<section class="panel settings-group"><h2>備份學習紀錄</h2><p class="muted">作答紀錄只存在這個瀏覽器。換裝置或清除瀏覽器資料前，請先下載備份。備份包含所有科目的作答、錯題、收藏、備註、成績與未完成的練習。</p><button class="btn" id="downloadBackup" type="button">下載備份</button><label for="backupUpload" class="input-label">從備份檔還原<input class="field" type="file" id="backupUpload" accept=".json,application/json"></label><button class="btn btn-secondary" id="restoreBackupButton" type="button">還原備份</button><p id="backupMessage" class="small-note" role="status" aria-live="polite">還原會取代這台裝置上同科目的紀錄。</p></section>`+
  `<section class="panel settings-group"><h2>匯出這科題庫</h2><p class="muted">「${esc(b.subjectName)}」共 ${b.chapters.length} 章、${b.questions.length} 題。下載的檔案包含題目、答案與解析，不包含作答紀錄和 ZIP 附件圖片。</p><button class="btn btn-secondary" id="exportQuestionBank" type="button">下載題庫 JSON</button><p id="exportQuestionBankMessage" class="small-note" role="status" aria-live="polite"></p></section>`+
- `<details class="panel settings-danger"><summary>刪除與重設</summary><section class="settings-group"><h3>重設這科的學習紀錄</h3><p class="muted">清除「${esc(b.subjectName)}」的作答、錯題、收藏、備註、成績與未完成的練習，題庫會保留。目前有 ${info.activeRecords} 題有紀錄。</p><button class="btn btn-danger" id="resetProgress">重設學習紀錄</button></section><section class="settings-group"><h3>刪除單題紀錄</h3><p class="muted">刪除某一題的作答、錯題、收藏與備註。已結算的成績不會重新計算。</p><label class="input-label">搜尋題目<input id="recordSearch" class="field" placeholder="輸入題目中的文字"></label><div id="recordMatches"></div></section><section class="settings-group"><h3>刪除題庫</h3><p class="muted">學習紀錄會保留。內建題庫刪除後不會自動回來，要重新匯入。如果只是暫時不用，建議改用封存。</p><label for="deleteBankScope" class="input-label">範圍<select id="deleteBankScope" class="field"><option value="selected">只刪除一科</option><option value="all">刪除全部題庫</option></select></label><label for="deleteBankId" class="input-label">科目<select id="deleteBankId" class="field">${[...subjectsNewestFirst(),...archivedSubjects()].map(x=>`<option value="${esc(x.id)}" ${x.id===b.subjectId?'selected':''}>${esc(x.name)}${isArchived(x.id)?'（已封存）':''}</option>`).join('')}</select></label><button class="btn btn-danger" id="removeBank" type="button">刪除所選題庫</button></section></details>`;
+ `<section class="panel settings-group"><h2>重設學習紀錄</h2><p class="muted">清除「${esc(b.subjectName)}」的作答、錯題、收藏、備註、成績與未完成的練習，題庫會保留。目前有 ${info.activeRecords} 題有紀錄。</p><button class="btn btn-danger" id="resetProgress">重設學習紀錄</button></section>`+
+ `<details class="panel settings-danger"><summary>刪除單題紀錄或題庫</summary><section class="settings-group"><h3>刪除單題紀錄</h3><p class="muted">刪除某一題的作答、錯題、收藏與備註。已結算的成績不會重新計算。</p><label class="input-label">搜尋題目<input id="recordSearch" class="field" placeholder="輸入題目中的文字"></label><div id="recordMatches"></div></section><section class="settings-group"><h3>刪除題庫</h3><p class="muted">學習紀錄會保留。內建題庫刪除後不會自動回來，要重新匯入。如果只是暫時不用，建議改用封存。</p><label for="deleteBankScope" class="input-label">範圍<select id="deleteBankScope" class="field"><option value="selected">只刪除一科</option><option value="all">刪除全部題庫</option></select></label><label for="deleteBankId" class="input-label">科目<select id="deleteBankId" class="field">${[...subjectsNewestFirst(),...archivedSubjects()].map(x=>`<option value="${esc(x.id)}" ${x.id===b.subjectId?'selected':''}>${esc(x.name)}${isArchived(x.id)?'（已封存）':''}</option>`).join('')}</select></label><button class="btn btn-danger" id="removeBank" type="button">刪除所選題庫</button></section></details>`;
  // 匯入及還原都可能重新繪製設定頁；每次顯示訊息前重新取得 DOM，避免寫入已卸載的節點。
  const message=(t,error=false,target='settingsMessage')=>{
   const el=document.getElementById(target)||document.getElementById('settingsMessage');
@@ -696,7 +699,7 @@ async function initializeSite(){
  }catch(e){showFirstImport(`載入失敗：${e.message}`);}
 }
 initializeSite();
-document.addEventListener('pet-hidden',()=>{const el=document.getElementById('petToggle');if(el)el.checked=false;});
+document.addEventListener('pet-toggled',()=>{const el=document.getElementById('petToggle');if(el)el.checked=!isPetHidden();});
 
 // Delegated private page image viewer, initialized once.
 content.addEventListener('click', async event=>{
@@ -718,3 +721,4 @@ function renderSubjectQuickSwitch(){
  });
 }
 const renderOriginal=render;render=()=>{renderSubjectQuickSwitch();renderOriginal();updatePet();};renderSubjectQuickSwitch();
+updatePet(); // 題庫已在本機時，首頁會在上面這行之前就畫好，這裡補上小人物的台詞

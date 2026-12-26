@@ -24,12 +24,12 @@ const EXCUSES=['……我沒有在滑手機。','……剛剛是在查單字。'
  * 10 is-sleep   睡著：兩分半沒動
  */
 const POSES=['is-happy','is-smile','is-wave','is-point','is-worry','is-cheer','is-read','is-phone','is-caught','is-hiding','is-awkward','is-sleep'];
-const box=document.getElementById('petBox');
+const box=document.getElementById('petBox'),recall=document.getElementById('petRecall');
 // 平板與手機不顯示；有些平板會自稱電腦，所以也看主要操作方式是不是觸控。
 const isComputer=!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)&&!(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)&&!matchMedia('(pointer: coarse)').matches;
 document.documentElement.classList.toggle('is-computer',isComputer);
 const img=(name,cls='')=>`<img src="images/pet/${name}.webp" alt="" class="${cls}" width="284" height="420" draggable="false">`;
-if(isComputer)box.innerHTML=`<div class="pet-bubble"><p></p><button type="button" class="pet-close" aria-label="隱藏小人物" title="隱藏，可在題庫設定重新顯示">×</button></div>
+if(isComputer)box.innerHTML=`<div class="pet-bubble"><p></p><button type="button" class="pet-close" aria-label="隱藏小人物" title="隱藏">×</button></div>
 <button type="button" class="pet" aria-label="小人物，點一下換一句話"><span class="pet-turn"><span class="pet-front">${img('tail','pet-tail')}${img('phone-hidden','pet-peek')}${img('body')}${img('arm-left','pet-arm-l')}${img('arm-right','pet-arm-r')}<span class="pet-head">${img('head')}${img('ear-left','pet-ear-l')}${img('ear-right','pet-ear-r')}${img('blink','pet-blink')}${img('happy','pet-smile')}${img('down','pet-down')}${img('worry','pet-worry')}${img('shock','pet-shock')}${img('glow','pet-glow')}</span><span class="pet-book">${img('page','pet-page')}${img('read')}</span><span class="pet-phone">${img('thumb','pet-thumb')}${img('phone')}</span></span></span><i class="pet-party" aria-hidden="true">${'<b></b>'.repeat(8)}</i><i class="pet-sweat" aria-hidden="true"></i><span class="pet-zzz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span></button>`;
 const bubble=box.querySelector('p'),figure=box.querySelector('.pet');
 let line='',base='',cheer=0,excuse=0,stepTimer,phoneTimer,sleepTimer;
@@ -37,7 +37,8 @@ let line='',base='',cheer=0,excuse=0,stepTimer,phoneTimer,sleepTimer;
 export function isPetHidden(){try{return localStorage.getItem(HIDDEN_KEY)==='1';}catch{return false;}}
 export function setPetHidden(hidden){
  try{if(hidden)localStorage.setItem(HIDDEN_KEY,'1');else localStorage.removeItem(HIDDEN_KEY);}catch{/* 無法儲存時只影響這次瀏覽 */}
- box.hidden=hidden;
+ box.hidden=hidden;recall.hidden=!hidden;
+ document.dispatchEvent(new Event('pet-toggled'));
 }
 function pose(name){
  figure.classList.remove(...POSES);
@@ -72,10 +73,11 @@ function awake(){
  phoneTimer=setTimeout(()=>play([['再看一個就好……','is-phone',0]]),PHONE_AFTER);
  sleepTimer=setTimeout(()=>{figure.dataset.asleep='1';play([['呼……呼……','is-sleep',0]]);},SLEEP_AFTER);
 }
-box.hidden=isPetHidden();
+box.hidden=isPetHidden();recall.hidden=!isPetHidden();
 if(isComputer){
+ recall.onclick=()=>{setPetHidden(false);play([['我回來了！','is-wave',3000]]);};
  figure.onclick=()=>play([CHEERS[cheer++%CHEERS.length]]);
- box.querySelector('.pet-close').onclick=()=>{setPetHidden(true);document.dispatchEvent(new Event('pet-hidden'));};
+ box.querySelector('.pet-close').onclick=()=>{setPetHidden(true);};
  for(const type of ['pointerdown','keydown','scroll','pointermove'])window.addEventListener(type,awake,{passive:true});
  awake();
 }
